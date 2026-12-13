@@ -1,0 +1,2001 @@
+goal,level,day,muscle_group,exercise,sets,reps
+muscle_gain,advanced,day4,shoulders,arnold press,4,6-8
+weight_loss,beginner,day5,chest,incline dumbbell press,4,10-12
+strength,intermediate,day2,shoulders,lateral raise,5,8-10
+weight_loss,intermediate,day3,back,pull ups,5,8-10
+endurance,beginner,day3,full_body,kettlebell swing,4,8-10
+muscle_gain,beginner,day1,core,leg raises,5,8-10
+endurance,beginner,day3,core,russian twist,3,10-12
+muscle_gain,advanced,day1,chest,incline dumbbell press,5,10-12
+muscle_gain,intermediate,day1,full_body,burpees,5,12-15
+muscle_gain,intermediate,day5,chest,push ups,3,12-15
+weight_loss,advanced,day2,chest,chest fly,4,6-8
+weight_loss,advanced,day1,core,sit ups,4,12-15
+weight_loss,intermediate,day5,core,leg raises,4,6-8
+strength,beginner,day4,legs,romanian deadlift,5,12-15
+weight_loss,intermediate,day5,back,barbell row,4,15-20
+muscle_gain,advanced,day4,arms,tricep pushdown,4,10-12
+weight_loss,advanced,day5,legs,squat,5,6-8
+endurance,beginner,day2,legs,leg press,3,6-8
+weight_loss,beginner,day3,back,lat pulldown,4,12-15
+weight_loss,intermediate,day3,chest,chest fly,5,8-10
+endurance,beginner,day5,full_body,burpees,4,12-15
+strength,beginner,day5,full_body,mountain climbers,5,8-10
+endurance,intermediate,day1,back,barbell row,5,12-15
+endurance,beginner,day4,core,leg raises,3,10-12
+strength,intermediate,day4,shoulders,lateral raise,4,12-15
+endurance,advanced,day1,arms,hammer curl,5,10-12
+weight_loss,beginner,day1,legs,romanian deadlift,4,12-15
+weight_loss,beginner,day1,arms,hammer curl,4,10-12
+muscle_gain,beginner,day4,back,pull ups,3,15-20
+endurance,intermediate,day4,shoulders,arnold press,3,15-20
+muscle_gain,beginner,day1,core,leg raises,5,10-12
+weight_loss,beginner,day4,core,plank,5,6-8
+weight_loss,advanced,day3,shoulders,lateral raise,3,6-8
+muscle_gain,intermediate,day5,arms,hammer curl,3,15-20
+muscle_gain,advanced,day3,core,sit ups,4,10-12
+weight_loss,beginner,day3,back,seated cable row,4,10-12
+endurance,intermediate,day3,full_body,mountain climbers,3,8-10
+muscle_gain,intermediate,day1,legs,leg press,5,8-10
+endurance,beginner,day3,chest,bench press,4,12-15
+endurance,advanced,day3,arms,tricep dips,5,8-10
+strength,beginner,day2,back,barbell row,4,10-12
+weight_loss,advanced,day2,legs,romanian deadlift,3,8-10
+weight_loss,advanced,day4,back,pull ups,5,10-12
+weight_loss,advanced,day3,back,seated cable row,5,8-10
+strength,advanced,day2,shoulders,overhead press,4,6-8
+endurance,intermediate,day4,legs,lunges,4,8-10
+strength,beginner,day1,full_body,kettlebell swing,3,12-15
+muscle_gain,intermediate,day4,chest,incline dumbbell press,3,6-8
+weight_loss,intermediate,day5,core,sit ups,4,12-15
+muscle_gain,advanced,day5,shoulders,front raise,5,15-20
+weight_loss,advanced,day5,arms,hammer curl,5,15-20
+strength,beginner,day5,arms,hammer curl,5,8-10
+weight_loss,beginner,day1,back,barbell row,5,8-10
+strength,beginner,day3,back,barbell row,5,15-20
+weight_loss,intermediate,day3,core,leg raises,5,15-20
+strength,advanced,day1,back,seated cable row,4,6-8
+weight_loss,advanced,day2,arms,hammer curl,3,10-12
+muscle_gain,advanced,day2,back,barbell row,4,8-10
+strength,advanced,day2,shoulders,overhead press,3,6-8
+endurance,intermediate,day2,shoulders,overhead press,4,10-12
+weight_loss,beginner,day4,full_body,mountain climbers,5,12-15
+muscle_gain,advanced,day2,back,barbell row,4,15-20
+weight_loss,advanced,day1,shoulders,overhead press,3,6-8
+weight_loss,intermediate,day2,shoulders,front raise,5,6-8
+endurance,intermediate,day4,core,sit ups,4,15-20
+strength,advanced,day4,chest,incline dumbbell press,3,6-8
+endurance,beginner,day3,core,leg raises,5,15-20
+muscle_gain,intermediate,day4,arms,tricep pushdown,5,10-12
+endurance,advanced,day3,chest,bench press,5,15-20
+strength,advanced,day5,shoulders,front raise,5,8-10
+muscle_gain,advanced,day3,core,russian twist,5,6-8
+weight_loss,advanced,day5,arms,tricep dips,4,10-12
+strength,beginner,day2,back,seated cable row,3,10-12
+endurance,intermediate,day3,shoulders,arnold press,4,12-15
+muscle_gain,beginner,day2,full_body,mountain climbers,5,15-20
+strength,intermediate,day1,legs,romanian deadlift,3,12-15
+endurance,intermediate,day1,arms,tricep dips,3,6-8
+muscle_gain,beginner,day5,shoulders,front raise,5,6-8
+strength,intermediate,day5,shoulders,lateral raise,5,10-12
+weight_loss,advanced,day3,core,leg raises,4,6-8
+strength,advanced,day4,shoulders,arnold press,3,8-10
+strength,beginner,day2,shoulders,overhead press,4,12-15
+weight_loss,intermediate,day3,arms,hammer curl,3,15-20
+endurance,intermediate,day1,back,pull ups,3,10-12
+strength,intermediate,day2,shoulders,arnold press,5,12-15
+weight_loss,beginner,day1,full_body,mountain climbers,4,10-12
+muscle_gain,advanced,day1,chest,bench press,5,10-12
+strength,intermediate,day4,chest,chest fly,4,6-8
+strength,intermediate,day2,chest,incline dumbbell press,3,15-20
+weight_loss,intermediate,day2,legs,squat,3,12-15
+endurance,advanced,day4,full_body,kettlebell swing,4,15-20
+endurance,beginner,day5,back,barbell row,3,12-15
+weight_loss,beginner,day1,legs,romanian deadlift,4,12-15
+muscle_gain,intermediate,day5,legs,romanian deadlift,4,15-20
+weight_loss,beginner,day1,arms,tricep dips,5,6-8
+endurance,advanced,day5,back,lat pulldown,5,6-8
+muscle_gain,intermediate,day4,back,pull ups,5,15-20
+muscle_gain,beginner,day2,chest,chest fly,4,15-20
+weight_loss,advanced,day5,legs,lunges,4,10-12
+strength,advanced,day3,full_body,mountain climbers,4,15-20
+muscle_gain,intermediate,day3,full_body,burpees,5,15-20
+strength,beginner,day2,core,russian twist,4,12-15
+endurance,intermediate,day3,chest,push ups,3,12-15
+endurance,intermediate,day4,core,plank,5,8-10
+weight_loss,advanced,day3,legs,squat,4,6-8
+weight_loss,advanced,day2,core,leg raises,5,6-8
+weight_loss,advanced,day5,arms,hammer curl,4,15-20
+muscle_gain,intermediate,day3,full_body,kettlebell swing,3,15-20
+strength,beginner,day5,legs,leg press,4,8-10
+weight_loss,beginner,day4,legs,lunges,5,8-10
+muscle_gain,advanced,day2,back,seated cable row,3,12-15
+strength,beginner,day3,full_body,jump squats,3,6-8
+endurance,advanced,day1,shoulders,arnold press,4,8-10
+muscle_gain,intermediate,day1,legs,lunges,3,8-10
+weight_loss,beginner,day1,arms,tricep pushdown,3,15-20
+weight_loss,intermediate,day2,back,pull ups,3,12-15
+weight_loss,intermediate,day2,legs,leg press,4,15-20
+endurance,intermediate,day1,full_body,kettlebell swing,3,6-8
+strength,intermediate,day5,core,sit ups,5,12-15
+endurance,beginner,day5,core,sit ups,5,12-15
+weight_loss,intermediate,day3,back,barbell row,3,15-20
+endurance,advanced,day5,full_body,burpees,3,8-10
+strength,beginner,day5,full_body,mountain climbers,3,6-8
+muscle_gain,advanced,day4,legs,romanian deadlift,4,10-12
+strength,beginner,day1,chest,bench press,4,8-10
+strength,intermediate,day5,full_body,kettlebell swing,4,8-10
+endurance,beginner,day1,shoulders,arnold press,3,12-15
+endurance,intermediate,day2,core,leg raises,5,8-10
+strength,beginner,day1,arms,hammer curl,5,8-10
+weight_loss,intermediate,day5,core,russian twist,4,15-20
+strength,advanced,day2,full_body,jump squats,3,6-8
+strength,beginner,day4,core,sit ups,4,10-12
+strength,advanced,day4,full_body,burpees,3,6-8
+strength,advanced,day2,core,plank,5,6-8
+endurance,beginner,day4,back,seated cable row,3,15-20
+muscle_gain,beginner,day3,chest,incline dumbbell press,4,8-10
+muscle_gain,intermediate,day1,arms,bicep curl,4,12-15
+endurance,intermediate,day3,back,seated cable row,3,15-20
+weight_loss,advanced,day3,legs,romanian deadlift,4,12-15
+endurance,beginner,day3,core,sit ups,4,12-15
+muscle_gain,intermediate,day5,back,lat pulldown,5,15-20
+endurance,advanced,day1,full_body,jump squats,5,12-15
+weight_loss,advanced,day2,back,pull ups,3,8-10
+weight_loss,intermediate,day2,core,russian twist,5,12-15
+weight_loss,advanced,day4,back,seated cable row,5,15-20
+muscle_gain,beginner,day5,legs,lunges,5,8-10
+endurance,beginner,day5,shoulders,front raise,3,10-12
+endurance,advanced,day2,legs,romanian deadlift,5,15-20
+weight_loss,intermediate,day2,shoulders,overhead press,3,10-12
+weight_loss,advanced,day2,shoulders,front raise,5,12-15
+endurance,intermediate,day1,chest,incline dumbbell press,5,12-15
+muscle_gain,beginner,day5,legs,lunges,5,6-8
+endurance,advanced,day1,chest,bench press,4,12-15
+weight_loss,advanced,day2,arms,tricep dips,5,10-12
+muscle_gain,beginner,day5,core,leg raises,3,8-10
+strength,intermediate,day1,arms,tricep pushdown,5,12-15
+endurance,intermediate,day1,legs,leg press,4,8-10
+weight_loss,intermediate,day5,arms,hammer curl,5,12-15
+strength,beginner,day1,arms,hammer curl,5,6-8
+weight_loss,intermediate,day1,shoulders,overhead press,4,10-12
+muscle_gain,beginner,day2,full_body,burpees,3,15-20
+endurance,beginner,day4,full_body,burpees,4,10-12
+endurance,beginner,day4,chest,bench press,5,6-8
+weight_loss,advanced,day1,back,lat pulldown,4,10-12
+muscle_gain,advanced,day3,core,russian twist,4,10-12
+endurance,beginner,day2,full_body,kettlebell swing,3,8-10
+endurance,beginner,day3,shoulders,front raise,3,8-10
+strength,beginner,day5,shoulders,lateral raise,4,12-15
+weight_loss,intermediate,day1,shoulders,overhead press,5,15-20
+weight_loss,beginner,day1,full_body,mountain climbers,3,10-12
+weight_loss,intermediate,day3,full_body,burpees,4,10-12
+weight_loss,advanced,day3,full_body,burpees,3,6-8
+weight_loss,intermediate,day2,full_body,kettlebell swing,5,8-10
+muscle_gain,intermediate,day2,chest,chest fly,3,10-12
+weight_loss,beginner,day4,chest,incline dumbbell press,5,15-20
+weight_loss,intermediate,day5,core,russian twist,5,15-20
+weight_loss,intermediate,day3,core,plank,3,8-10
+strength,advanced,day3,legs,lunges,5,10-12
+weight_loss,beginner,day5,core,russian twist,3,6-8
+strength,beginner,day5,shoulders,front raise,5,12-15
+weight_loss,advanced,day5,arms,hammer curl,3,10-12
+strength,advanced,day5,back,barbell row,3,15-20
+endurance,advanced,day1,full_body,jump squats,5,6-8
+muscle_gain,advanced,day2,core,leg raises,4,10-12
+endurance,beginner,day2,arms,tricep pushdown,5,15-20
+muscle_gain,beginner,day1,shoulders,arnold press,5,6-8
+weight_loss,advanced,day2,core,russian twist,4,12-15
+muscle_gain,advanced,day1,legs,romanian deadlift,4,15-20
+muscle_gain,advanced,day3,legs,squat,4,10-12
+muscle_gain,beginner,day4,back,seated cable row,3,15-20
+muscle_gain,advanced,day5,shoulders,overhead press,5,10-12
+weight_loss,advanced,day4,back,lat pulldown,3,10-12
+endurance,intermediate,day5,full_body,jump squats,4,8-10
+muscle_gain,beginner,day3,chest,incline dumbbell press,3,10-12
+strength,intermediate,day1,back,barbell row,4,15-20
+muscle_gain,advanced,day3,shoulders,arnold press,4,15-20
+weight_loss,advanced,day1,arms,hammer curl,3,8-10
+endurance,advanced,day5,legs,lunges,5,15-20
+muscle_gain,beginner,day4,arms,tricep dips,3,6-8
+strength,advanced,day5,core,russian twist,3,6-8
+strength,advanced,day3,core,russian twist,3,12-15
+muscle_gain,beginner,day5,shoulders,arnold press,4,8-10
+weight_loss,intermediate,day5,arms,bicep curl,4,10-12
+weight_loss,beginner,day1,legs,leg press,4,10-12
+endurance,advanced,day2,full_body,mountain climbers,4,6-8
+endurance,advanced,day3,chest,chest fly,5,8-10
+endurance,beginner,day1,back,lat pulldown,4,10-12
+strength,beginner,day4,core,sit ups,5,12-15
+muscle_gain,beginner,day1,legs,lunges,3,6-8
+endurance,advanced,day1,chest,push ups,3,10-12
+endurance,advanced,day4,core,sit ups,5,15-20
+muscle_gain,intermediate,day4,back,pull ups,3,10-12
+weight_loss,advanced,day3,core,russian twist,5,8-10
+endurance,beginner,day3,full_body,mountain climbers,5,6-8
+muscle_gain,advanced,day3,chest,bench press,4,15-20
+endurance,beginner,day2,chest,chest fly,5,10-12
+endurance,advanced,day4,arms,tricep pushdown,4,10-12
+weight_loss,beginner,day4,shoulders,overhead press,4,15-20
+muscle_gain,advanced,day5,chest,chest fly,3,8-10
+endurance,beginner,day4,chest,incline dumbbell press,4,12-15
+muscle_gain,advanced,day4,shoulders,overhead press,4,8-10
+strength,beginner,day5,chest,chest fly,5,15-20
+muscle_gain,advanced,day2,back,lat pulldown,5,6-8
+strength,intermediate,day4,shoulders,lateral raise,3,10-12
+muscle_gain,intermediate,day5,arms,bicep curl,5,10-12
+strength,beginner,day2,back,seated cable row,4,8-10
+weight_loss,intermediate,day3,chest,bench press,5,8-10
+muscle_gain,advanced,day4,full_body,burpees,3,8-10
+weight_loss,advanced,day4,shoulders,arnold press,4,6-8
+strength,intermediate,day3,arms,tricep dips,3,8-10
+endurance,beginner,day1,chest,chest fly,4,6-8
+weight_loss,advanced,day3,shoulders,front raise,4,12-15
+endurance,advanced,day2,arms,tricep dips,3,6-8
+muscle_gain,beginner,day3,shoulders,arnold press,3,10-12
+strength,advanced,day3,full_body,kettlebell swing,5,8-10
+weight_loss,beginner,day4,core,russian twist,4,6-8
+endurance,advanced,day3,full_body,kettlebell swing,5,12-15
+endurance,advanced,day1,full_body,mountain climbers,5,12-15
+endurance,intermediate,day3,full_body,jump squats,4,15-20
+endurance,beginner,day5,shoulders,arnold press,5,15-20
+weight_loss,beginner,day1,core,leg raises,3,15-20
+muscle_gain,intermediate,day1,arms,tricep dips,4,8-10
+endurance,advanced,day3,chest,bench press,4,12-15
+endurance,beginner,day4,chest,push ups,4,8-10
+weight_loss,intermediate,day5,full_body,mountain climbers,4,10-12
+weight_loss,advanced,day3,full_body,jump squats,3,8-10
+weight_loss,beginner,day4,arms,tricep pushdown,5,6-8
+muscle_gain,intermediate,day5,legs,leg press,5,6-8
+strength,advanced,day3,chest,incline dumbbell press,5,15-20
+muscle_gain,advanced,day1,arms,hammer curl,4,15-20
+strength,intermediate,day4,chest,push ups,4,12-15
+weight_loss,advanced,day4,legs,lunges,3,6-8
+strength,intermediate,day1,shoulders,front raise,4,10-12
+endurance,beginner,day3,core,plank,5,8-10
+strength,advanced,day3,back,barbell row,5,15-20
+weight_loss,advanced,day4,legs,lunges,3,6-8
+muscle_gain,intermediate,day5,arms,tricep dips,3,12-15
+strength,advanced,day5,arms,tricep dips,4,12-15
+weight_loss,intermediate,day1,back,barbell row,3,15-20
+strength,advanced,day3,back,pull ups,5,10-12
+muscle_gain,advanced,day3,core,sit ups,4,10-12
+strength,beginner,day1,shoulders,arnold press,3,10-12
+endurance,beginner,day4,core,leg raises,5,15-20
+endurance,beginner,day3,arms,bicep curl,5,10-12
+muscle_gain,advanced,day3,arms,hammer curl,4,8-10
+endurance,intermediate,day1,arms,tricep pushdown,3,6-8
+weight_loss,beginner,day5,core,sit ups,4,10-12
+endurance,intermediate,day1,legs,leg press,5,12-15
+muscle_gain,advanced,day4,arms,tricep pushdown,3,6-8
+muscle_gain,intermediate,day1,shoulders,arnold press,3,6-8
+weight_loss,beginner,day2,core,sit ups,4,10-12
+endurance,advanced,day5,shoulders,front raise,3,6-8
+weight_loss,beginner,day5,back,barbell row,3,12-15
+strength,beginner,day4,full_body,mountain climbers,4,12-15
+muscle_gain,beginner,day4,arms,tricep dips,4,6-8
+strength,advanced,day5,full_body,kettlebell swing,5,12-15
+muscle_gain,intermediate,day4,chest,chest fly,3,10-12
+strength,beginner,day3,arms,tricep pushdown,5,15-20
+endurance,intermediate,day5,legs,squat,4,12-15
+endurance,beginner,day1,shoulders,arnold press,4,15-20
+endurance,beginner,day3,chest,push ups,5,15-20
+weight_loss,beginner,day5,arms,hammer curl,4,10-12
+weight_loss,advanced,day4,back,lat pulldown,4,15-20
+weight_loss,beginner,day5,full_body,kettlebell swing,5,15-20
+muscle_gain,intermediate,day1,chest,push ups,3,15-20
+muscle_gain,beginner,day1,shoulders,lateral raise,4,10-12
+strength,beginner,day2,legs,leg press,4,15-20
+weight_loss,advanced,day1,legs,leg press,5,6-8
+muscle_gain,beginner,day3,chest,bench press,3,15-20
+muscle_gain,intermediate,day2,arms,tricep pushdown,5,15-20
+strength,intermediate,day2,core,leg raises,3,15-20
+strength,beginner,day3,arms,tricep pushdown,3,15-20
+muscle_gain,beginner,day5,core,plank,4,6-8
+strength,intermediate,day4,core,russian twist,3,15-20
+weight_loss,advanced,day3,arms,tricep dips,4,8-10
+strength,beginner,day2,full_body,kettlebell swing,5,8-10
+endurance,beginner,day5,shoulders,front raise,4,6-8
+strength,intermediate,day3,legs,romanian deadlift,3,6-8
+weight_loss,beginner,day1,legs,romanian deadlift,5,8-10
+muscle_gain,beginner,day2,core,sit ups,3,12-15
+weight_loss,intermediate,day5,back,barbell row,3,10-12
+strength,intermediate,day2,core,leg raises,3,12-15
+strength,beginner,day2,shoulders,overhead press,4,6-8
+muscle_gain,intermediate,day1,full_body,kettlebell swing,4,6-8
+weight_loss,advanced,day4,chest,incline dumbbell press,5,6-8
+muscle_gain,beginner,day2,legs,lunges,5,8-10
+muscle_gain,advanced,day2,shoulders,lateral raise,5,10-12
+muscle_gain,beginner,day5,back,lat pulldown,3,15-20
+endurance,beginner,day2,shoulders,front raise,5,6-8
+weight_loss,beginner,day2,full_body,mountain climbers,4,6-8
+endurance,intermediate,day1,legs,squat,3,6-8
+muscle_gain,advanced,day1,full_body,mountain climbers,4,8-10
+endurance,beginner,day1,back,barbell row,3,8-10
+endurance,beginner,day3,core,russian twist,4,15-20
+weight_loss,intermediate,day1,arms,bicep curl,3,10-12
+endurance,beginner,day5,shoulders,front raise,3,15-20
+muscle_gain,advanced,day5,arms,bicep curl,5,12-15
+muscle_gain,advanced,day3,back,seated cable row,4,15-20
+muscle_gain,advanced,day3,arms,tricep pushdown,5,6-8
+endurance,intermediate,day4,legs,squat,4,12-15
+weight_loss,advanced,day4,legs,squat,5,6-8
+weight_loss,beginner,day5,back,pull ups,3,10-12
+muscle_gain,advanced,day2,legs,leg press,3,8-10
+endurance,intermediate,day2,arms,tricep dips,5,12-15
+endurance,intermediate,day3,arms,tricep dips,5,10-12
+strength,intermediate,day5,legs,squat,4,8-10
+weight_loss,beginner,day4,chest,incline dumbbell press,4,6-8
+weight_loss,beginner,day5,core,sit ups,4,12-15
+endurance,beginner,day4,full_body,burpees,3,10-12
+strength,advanced,day1,shoulders,front raise,4,10-12
+endurance,beginner,day1,legs,romanian deadlift,5,8-10
+strength,intermediate,day3,core,sit ups,4,8-10
+weight_loss,beginner,day2,core,plank,3,10-12
+strength,beginner,day4,chest,incline dumbbell press,3,12-15
+endurance,beginner,day3,core,sit ups,4,12-15
+muscle_gain,advanced,day2,core,russian twist,3,15-20
+weight_loss,beginner,day3,arms,bicep curl,5,12-15
+weight_loss,intermediate,day3,shoulders,lateral raise,3,6-8
+strength,advanced,day2,back,lat pulldown,3,8-10
+endurance,beginner,day2,shoulders,front raise,4,12-15
+strength,beginner,day3,core,leg raises,5,12-15
+weight_loss,advanced,day1,full_body,mountain climbers,3,12-15
+muscle_gain,intermediate,day2,core,sit ups,3,12-15
+muscle_gain,beginner,day4,chest,chest fly,4,10-12
+endurance,advanced,day4,full_body,burpees,5,10-12
+muscle_gain,intermediate,day3,chest,bench press,5,8-10
+endurance,intermediate,day5,arms,bicep curl,5,10-12
+weight_loss,advanced,day1,back,barbell row,5,10-12
+endurance,intermediate,day3,legs,romanian deadlift,4,12-15
+weight_loss,beginner,day4,full_body,jump squats,4,6-8
+strength,intermediate,day4,legs,squat,5,10-12
+muscle_gain,beginner,day3,core,plank,4,12-15
+strength,intermediate,day1,core,leg raises,5,8-10
+weight_loss,beginner,day4,chest,push ups,5,10-12
+endurance,beginner,day5,arms,hammer curl,5,6-8
+muscle_gain,advanced,day4,arms,hammer curl,3,6-8
+strength,beginner,day2,back,seated cable row,3,15-20
+weight_loss,beginner,day3,arms,tricep dips,4,15-20
+weight_loss,advanced,day1,legs,lunges,3,6-8
+muscle_gain,intermediate,day3,legs,leg press,3,8-10
+endurance,intermediate,day3,chest,incline dumbbell press,4,8-10
+weight_loss,advanced,day5,shoulders,arnold press,5,12-15
+weight_loss,intermediate,day3,legs,lunges,3,12-15
+endurance,advanced,day2,core,russian twist,4,12-15
+endurance,intermediate,day3,back,lat pulldown,4,12-15
+strength,intermediate,day3,full_body,jump squats,4,12-15
+weight_loss,intermediate,day3,full_body,burpees,4,8-10
+weight_loss,advanced,day5,legs,lunges,3,8-10
+strength,beginner,day1,legs,romanian deadlift,5,6-8
+endurance,advanced,day4,core,leg raises,4,12-15
+muscle_gain,advanced,day2,back,seated cable row,4,12-15
+endurance,intermediate,day1,arms,tricep dips,4,15-20
+endurance,intermediate,day1,shoulders,lateral raise,5,10-12
+muscle_gain,advanced,day2,core,russian twist,4,6-8
+endurance,advanced,day5,chest,incline dumbbell press,3,12-15
+weight_loss,beginner,day1,shoulders,front raise,4,12-15
+weight_loss,intermediate,day5,core,leg raises,4,15-20
+muscle_gain,intermediate,day4,shoulders,lateral raise,5,12-15
+strength,beginner,day2,shoulders,lateral raise,3,10-12
+endurance,intermediate,day1,core,russian twist,4,12-15
+weight_loss,advanced,day3,full_body,mountain climbers,4,8-10
+weight_loss,advanced,day5,back,seated cable row,4,15-20
+weight_loss,intermediate,day1,chest,chest fly,5,10-12
+weight_loss,intermediate,day3,arms,hammer curl,3,15-20
+strength,beginner,day4,shoulders,lateral raise,5,10-12
+endurance,advanced,day5,full_body,mountain climbers,5,6-8
+endurance,beginner,day4,legs,squat,4,6-8
+strength,advanced,day2,shoulders,arnold press,4,8-10
+muscle_gain,intermediate,day5,legs,squat,4,6-8
+endurance,beginner,day5,core,leg raises,3,8-10
+strength,beginner,day5,full_body,kettlebell swing,4,8-10
+endurance,beginner,day1,shoulders,overhead press,3,15-20
+muscle_gain,advanced,day1,back,seated cable row,4,15-20
+weight_loss,intermediate,day5,core,russian twist,3,15-20
+strength,intermediate,day3,chest,bench press,3,12-15
+weight_loss,advanced,day3,core,leg raises,4,6-8
+strength,intermediate,day4,back,barbell row,4,12-15
+weight_loss,advanced,day3,chest,chest fly,5,8-10
+weight_loss,beginner,day3,chest,incline dumbbell press,5,8-10
+strength,advanced,day5,legs,romanian deadlift,3,10-12
+strength,advanced,day4,back,lat pulldown,3,15-20
+strength,beginner,day4,full_body,kettlebell swing,5,15-20
+endurance,intermediate,day3,back,lat pulldown,5,12-15
+strength,intermediate,day3,arms,tricep dips,4,10-12
+muscle_gain,advanced,day5,chest,incline dumbbell press,3,15-20
+muscle_gain,beginner,day2,back,pull ups,3,8-10
+endurance,beginner,day5,full_body,mountain climbers,5,6-8
+strength,intermediate,day1,core,plank,4,8-10
+strength,intermediate,day3,shoulders,lateral raise,5,6-8
+strength,beginner,day4,legs,lunges,5,10-12
+endurance,advanced,day5,legs,romanian deadlift,5,6-8
+weight_loss,intermediate,day2,chest,bench press,5,12-15
+muscle_gain,beginner,day2,chest,bench press,3,10-12
+endurance,beginner,day3,shoulders,arnold press,5,10-12
+strength,intermediate,day5,core,plank,4,15-20
+endurance,beginner,day5,legs,squat,5,8-10
+muscle_gain,beginner,day5,back,pull ups,5,12-15
+strength,advanced,day3,legs,lunges,3,8-10
+weight_loss,intermediate,day3,arms,tricep pushdown,5,10-12
+strength,intermediate,day4,back,lat pulldown,5,12-15
+strength,advanced,day5,arms,tricep dips,4,10-12
+strength,beginner,day3,legs,leg press,3,6-8
+weight_loss,intermediate,day5,shoulders,front raise,5,8-10
+weight_loss,beginner,day5,shoulders,arnold press,3,15-20
+muscle_gain,beginner,day2,chest,chest fly,5,12-15
+strength,intermediate,day2,chest,push ups,5,15-20
+weight_loss,beginner,day5,back,lat pulldown,3,10-12
+muscle_gain,beginner,day5,arms,hammer curl,5,10-12
+strength,advanced,day4,full_body,kettlebell swing,5,10-12
+endurance,beginner,day4,back,seated cable row,4,15-20
+muscle_gain,intermediate,day4,arms,tricep pushdown,4,10-12
+weight_loss,advanced,day5,full_body,mountain climbers,3,10-12
+muscle_gain,advanced,day3,full_body,kettlebell swing,4,8-10
+strength,beginner,day1,legs,leg press,5,12-15
+muscle_gain,advanced,day3,back,lat pulldown,3,10-12
+strength,beginner,day2,core,sit ups,4,8-10
+endurance,beginner,day3,legs,lunges,4,8-10
+muscle_gain,advanced,day1,back,barbell row,3,6-8
+muscle_gain,intermediate,day4,shoulders,front raise,3,10-12
+strength,intermediate,day4,legs,romanian deadlift,3,6-8
+muscle_gain,intermediate,day4,legs,squat,3,15-20
+weight_loss,intermediate,day1,chest,chest fly,5,12-15
+muscle_gain,intermediate,day4,chest,bench press,5,12-15
+endurance,intermediate,day1,core,russian twist,3,10-12
+strength,advanced,day1,arms,tricep dips,5,8-10
+endurance,advanced,day4,chest,push ups,4,6-8
+muscle_gain,intermediate,day4,arms,hammer curl,4,6-8
+strength,advanced,day4,arms,bicep curl,4,10-12
+strength,advanced,day2,legs,leg press,4,15-20
+strength,beginner,day4,chest,bench press,4,12-15
+endurance,advanced,day2,core,sit ups,4,12-15
+strength,advanced,day3,legs,squat,5,12-15
+weight_loss,advanced,day3,legs,squat,4,10-12
+endurance,intermediate,day5,legs,leg press,4,15-20
+weight_loss,advanced,day3,back,seated cable row,4,12-15
+muscle_gain,beginner,day4,core,sit ups,5,15-20
+endurance,advanced,day3,chest,bench press,4,15-20
+strength,beginner,day5,core,sit ups,3,6-8
+muscle_gain,intermediate,day4,shoulders,front raise,3,12-15
+strength,advanced,day3,arms,hammer curl,3,12-15
+weight_loss,advanced,day5,back,lat pulldown,3,6-8
+muscle_gain,advanced,day1,shoulders,overhead press,4,6-8
+strength,beginner,day1,shoulders,arnold press,5,15-20
+weight_loss,intermediate,day5,back,pull ups,5,12-15
+strength,intermediate,day5,shoulders,overhead press,5,15-20
+muscle_gain,intermediate,day3,legs,romanian deadlift,5,10-12
+muscle_gain,beginner,day4,back,barbell row,3,8-10
+muscle_gain,beginner,day3,shoulders,overhead press,5,10-12
+muscle_gain,advanced,day5,arms,tricep pushdown,3,15-20
+endurance,intermediate,day5,shoulders,front raise,5,10-12
+endurance,advanced,day3,chest,push ups,5,12-15
+endurance,intermediate,day2,back,barbell row,3,12-15
+weight_loss,beginner,day2,core,russian twist,5,8-10
+muscle_gain,advanced,day2,back,seated cable row,3,12-15
+weight_loss,beginner,day5,legs,leg press,5,12-15
+strength,beginner,day5,legs,squat,5,6-8
+strength,beginner,day3,core,russian twist,5,12-15
+endurance,advanced,day2,shoulders,front raise,5,10-12
+endurance,advanced,day2,full_body,mountain climbers,3,10-12
+endurance,beginner,day5,legs,leg press,5,15-20
+endurance,advanced,day4,full_body,mountain climbers,4,10-12
+weight_loss,intermediate,day5,shoulders,lateral raise,3,6-8
+weight_loss,intermediate,day1,core,plank,3,10-12
+endurance,beginner,day2,arms,tricep pushdown,5,12-15
+muscle_gain,advanced,day3,chest,push ups,5,10-12
+strength,intermediate,day3,shoulders,lateral raise,4,8-10
+weight_loss,advanced,day4,back,lat pulldown,5,10-12
+muscle_gain,intermediate,day3,legs,lunges,5,15-20
+weight_loss,beginner,day2,core,leg raises,4,15-20
+strength,intermediate,day1,legs,romanian deadlift,4,12-15
+strength,beginner,day1,arms,hammer curl,4,6-8
+weight_loss,intermediate,day4,back,barbell row,4,12-15
+endurance,advanced,day4,back,pull ups,4,6-8
+weight_loss,intermediate,day2,arms,bicep curl,3,8-10
+endurance,beginner,day3,full_body,kettlebell swing,4,12-15
+muscle_gain,advanced,day2,legs,lunges,4,10-12
+muscle_gain,intermediate,day2,full_body,burpees,5,8-10
+strength,beginner,day2,back,lat pulldown,3,15-20
+strength,advanced,day2,legs,squat,3,6-8
+strength,beginner,day5,chest,chest fly,5,6-8
+weight_loss,beginner,day4,back,pull ups,3,6-8
+muscle_gain,advanced,day5,back,barbell row,3,6-8
+strength,advanced,day1,arms,bicep curl,3,10-12
+muscle_gain,intermediate,day3,core,russian twist,5,6-8
+endurance,beginner,day5,full_body,burpees,3,6-8
+endurance,beginner,day5,arms,tricep dips,3,10-12
+weight_loss,intermediate,day2,legs,leg press,3,10-12
+strength,beginner,day2,shoulders,front raise,3,10-12
+weight_loss,beginner,day4,back,lat pulldown,5,8-10
+strength,advanced,day5,full_body,mountain climbers,5,12-15
+weight_loss,intermediate,day2,back,barbell row,3,12-15
+strength,advanced,day5,core,russian twist,5,12-15
+weight_loss,advanced,day2,chest,chest fly,4,10-12
+endurance,intermediate,day1,legs,lunges,4,12-15
+weight_loss,advanced,day5,back,lat pulldown,4,12-15
+muscle_gain,beginner,day1,legs,romanian deadlift,3,8-10
+muscle_gain,advanced,day5,full_body,jump squats,5,6-8
+endurance,beginner,day3,shoulders,lateral raise,3,10-12
+endurance,intermediate,day2,chest,incline dumbbell press,4,8-10
+weight_loss,advanced,day5,arms,bicep curl,3,10-12
+weight_loss,advanced,day2,full_body,burpees,5,8-10
+strength,advanced,day4,full_body,mountain climbers,3,15-20
+strength,beginner,day5,full_body,mountain climbers,3,8-10
+weight_loss,advanced,day5,legs,romanian deadlift,3,12-15
+weight_loss,intermediate,day2,legs,romanian deadlift,5,8-10
+weight_loss,beginner,day2,shoulders,lateral raise,4,12-15
+endurance,intermediate,day5,back,pull ups,5,8-10
+muscle_gain,beginner,day2,core,leg raises,5,12-15
+endurance,intermediate,day5,legs,romanian deadlift,4,8-10
+endurance,advanced,day1,arms,tricep dips,4,15-20
+strength,advanced,day2,arms,tricep pushdown,4,8-10
+strength,intermediate,day2,legs,squat,5,12-15
+endurance,advanced,day5,shoulders,lateral raise,3,10-12
+endurance,beginner,day3,chest,push ups,3,10-12
+muscle_gain,advanced,day4,arms,bicep curl,4,6-8
+endurance,beginner,day5,full_body,mountain climbers,3,15-20
+endurance,advanced,day4,back,seated cable row,4,12-15
+strength,advanced,day3,legs,romanian deadlift,3,6-8
+endurance,advanced,day2,full_body,mountain climbers,4,12-15
+endurance,advanced,day2,arms,hammer curl,5,8-10
+strength,beginner,day1,legs,romanian deadlift,3,10-12
+endurance,advanced,day4,core,leg raises,5,12-15
+strength,beginner,day4,shoulders,lateral raise,4,15-20
+endurance,intermediate,day3,full_body,mountain climbers,3,10-12
+endurance,intermediate,day1,shoulders,arnold press,5,12-15
+weight_loss,advanced,day5,core,sit ups,5,12-15
+endurance,intermediate,day2,arms,tricep dips,3,10-12
+strength,beginner,day4,chest,chest fly,5,8-10
+muscle_gain,advanced,day1,full_body,mountain climbers,4,10-12
+endurance,advanced,day1,core,leg raises,3,12-15
+strength,intermediate,day5,core,leg raises,5,8-10
+strength,intermediate,day4,back,pull ups,3,6-8
+muscle_gain,intermediate,day1,legs,lunges,4,12-15
+weight_loss,intermediate,day2,back,pull ups,5,6-8
+muscle_gain,beginner,day5,arms,bicep curl,3,8-10
+weight_loss,intermediate,day5,full_body,mountain climbers,4,8-10
+strength,beginner,day1,back,pull ups,5,6-8
+muscle_gain,beginner,day3,legs,squat,3,10-12
+weight_loss,advanced,day3,shoulders,lateral raise,5,12-15
+weight_loss,advanced,day1,arms,bicep curl,4,15-20
+weight_loss,advanced,day1,shoulders,front raise,3,8-10
+muscle_gain,intermediate,day1,full_body,burpees,3,6-8
+weight_loss,beginner,day5,back,barbell row,5,12-15
+strength,intermediate,day1,shoulders,arnold press,3,12-15
+endurance,advanced,day5,core,plank,3,10-12
+strength,beginner,day3,chest,chest fly,3,8-10
+muscle_gain,advanced,day5,back,seated cable row,4,8-10
+strength,advanced,day2,full_body,kettlebell swing,4,15-20
+weight_loss,beginner,day5,legs,squat,5,8-10
+weight_loss,intermediate,day4,shoulders,arnold press,4,12-15
+strength,advanced,day1,chest,chest fly,4,15-20
+weight_loss,beginner,day2,back,pull ups,5,6-8
+weight_loss,advanced,day3,back,lat pulldown,5,8-10
+weight_loss,beginner,day2,chest,push ups,5,6-8
+muscle_gain,advanced,day5,back,lat pulldown,3,12-15
+muscle_gain,beginner,day3,legs,squat,3,10-12
+strength,intermediate,day3,chest,incline dumbbell press,5,8-10
+endurance,intermediate,day2,shoulders,front raise,3,6-8
+endurance,intermediate,day4,core,sit ups,3,8-10
+weight_loss,advanced,day5,arms,hammer curl,5,8-10
+strength,beginner,day2,chest,incline dumbbell press,5,8-10
+strength,advanced,day5,shoulders,lateral raise,3,10-12
+weight_loss,beginner,day4,arms,tricep dips,4,10-12
+strength,intermediate,day4,core,plank,5,6-8
+weight_loss,advanced,day2,chest,bench press,5,12-15
+muscle_gain,beginner,day5,arms,bicep curl,3,10-12
+muscle_gain,beginner,day1,shoulders,front raise,4,8-10
+strength,beginner,day2,full_body,mountain climbers,3,15-20
+muscle_gain,advanced,day5,legs,romanian deadlift,5,12-15
+muscle_gain,beginner,day2,legs,squat,3,10-12
+weight_loss,intermediate,day5,back,pull ups,4,15-20
+endurance,intermediate,day1,full_body,mountain climbers,5,10-12
+endurance,beginner,day4,shoulders,lateral raise,4,15-20
+strength,beginner,day2,legs,leg press,3,8-10
+weight_loss,intermediate,day3,shoulders,overhead press,3,10-12
+strength,intermediate,day1,core,plank,4,6-8
+strength,advanced,day1,full_body,burpees,3,15-20
+muscle_gain,advanced,day4,chest,chest fly,4,15-20
+muscle_gain,advanced,day5,legs,romanian deadlift,4,12-15
+weight_loss,intermediate,day1,core,russian twist,5,10-12
+muscle_gain,intermediate,day5,legs,romanian deadlift,5,8-10
+weight_loss,beginner,day1,chest,incline dumbbell press,4,8-10
+endurance,intermediate,day4,chest,chest fly,4,10-12
+weight_loss,advanced,day1,back,lat pulldown,4,15-20
+muscle_gain,beginner,day2,shoulders,arnold press,4,15-20
+endurance,beginner,day5,legs,squat,5,6-8
+strength,beginner,day4,legs,squat,3,12-15
+strength,intermediate,day5,chest,chest fly,3,8-10
+weight_loss,intermediate,day3,shoulders,overhead press,5,12-15
+strength,intermediate,day2,arms,tricep pushdown,3,15-20
+weight_loss,intermediate,day5,shoulders,arnold press,3,8-10
+strength,advanced,day4,shoulders,arnold press,4,12-15
+weight_loss,intermediate,day5,legs,leg press,3,6-8
+endurance,advanced,day5,core,plank,5,15-20
+weight_loss,intermediate,day4,full_body,kettlebell swing,3,8-10
+muscle_gain,intermediate,day4,shoulders,front raise,3,6-8
+weight_loss,beginner,day5,legs,lunges,4,15-20
+muscle_gain,beginner,day5,core,russian twist,5,6-8
+endurance,advanced,day1,shoulders,arnold press,4,10-12
+weight_loss,intermediate,day2,core,sit ups,5,6-8
+endurance,beginner,day4,shoulders,lateral raise,4,15-20
+endurance,beginner,day1,core,russian twist,5,10-12
+weight_loss,advanced,day4,full_body,burpees,3,6-8
+endurance,advanced,day1,core,plank,3,10-12
+weight_loss,intermediate,day4,core,leg raises,3,6-8
+endurance,advanced,day5,legs,squat,5,12-15
+weight_loss,beginner,day5,chest,incline dumbbell press,5,15-20
+strength,beginner,day5,shoulders,overhead press,5,10-12
+muscle_gain,beginner,day3,back,seated cable row,4,15-20
+weight_loss,beginner,day3,shoulders,arnold press,4,8-10
+endurance,beginner,day2,back,barbell row,4,6-8
+strength,intermediate,day2,core,russian twist,4,6-8
+endurance,beginner,day4,shoulders,arnold press,3,6-8
+muscle_gain,beginner,day1,back,seated cable row,3,10-12
+endurance,advanced,day4,chest,incline dumbbell press,3,6-8
+muscle_gain,advanced,day1,arms,tricep dips,3,8-10
+endurance,advanced,day4,chest,chest fly,3,10-12
+muscle_gain,beginner,day4,back,seated cable row,3,15-20
+muscle_gain,beginner,day1,chest,bench press,3,6-8
+endurance,advanced,day2,legs,squat,4,6-8
+weight_loss,advanced,day4,legs,lunges,4,8-10
+muscle_gain,intermediate,day1,arms,tricep dips,5,8-10
+weight_loss,intermediate,day1,shoulders,overhead press,3,8-10
+muscle_gain,advanced,day1,arms,hammer curl,3,10-12
+weight_loss,beginner,day5,legs,romanian deadlift,4,10-12
+strength,beginner,day4,core,plank,4,8-10
+muscle_gain,advanced,day1,legs,squat,5,8-10
+weight_loss,beginner,day4,shoulders,lateral raise,5,6-8
+endurance,intermediate,day4,legs,romanian deadlift,3,6-8
+muscle_gain,intermediate,day1,full_body,burpees,4,6-8
+muscle_gain,beginner,day1,legs,lunges,3,8-10
+weight_loss,advanced,day1,arms,tricep dips,5,10-12
+muscle_gain,intermediate,day5,chest,push ups,5,15-20
+muscle_gain,beginner,day1,full_body,jump squats,5,15-20
+muscle_gain,intermediate,day3,shoulders,front raise,3,15-20
+endurance,beginner,day2,full_body,jump squats,5,12-15
+weight_loss,advanced,day5,shoulders,arnold press,5,15-20
+muscle_gain,advanced,day4,arms,tricep pushdown,5,8-10
+strength,advanced,day1,core,plank,3,10-12
+strength,advanced,day4,arms,bicep curl,5,10-12
+weight_loss,intermediate,day5,back,pull ups,3,15-20
+muscle_gain,intermediate,day3,back,barbell row,3,6-8
+strength,beginner,day1,full_body,kettlebell swing,3,6-8
+endurance,advanced,day4,chest,chest fly,5,8-10
+weight_loss,beginner,day3,full_body,kettlebell swing,3,15-20
+strength,beginner,day4,core,sit ups,3,15-20
+endurance,intermediate,day1,chest,push ups,5,10-12
+endurance,advanced,day3,arms,tricep pushdown,5,6-8
+endurance,advanced,day5,shoulders,front raise,4,8-10
+endurance,advanced,day2,core,plank,5,8-10
+muscle_gain,beginner,day2,arms,hammer curl,5,6-8
+muscle_gain,advanced,day3,shoulders,arnold press,3,8-10
+muscle_gain,intermediate,day5,legs,leg press,5,15-20
+strength,beginner,day2,legs,leg press,4,12-15
+strength,beginner,day4,back,lat pulldown,4,10-12
+weight_loss,advanced,day5,arms,hammer curl,4,8-10
+endurance,beginner,day2,shoulders,lateral raise,5,12-15
+muscle_gain,intermediate,day4,core,plank,4,15-20
+endurance,advanced,day5,chest,push ups,5,10-12
+endurance,advanced,day1,arms,tricep pushdown,4,12-15
+strength,beginner,day4,full_body,mountain climbers,5,15-20
+weight_loss,advanced,day5,chest,bench press,5,8-10
+strength,intermediate,day4,legs,lunges,5,10-12
+endurance,beginner,day3,back,pull ups,5,6-8
+weight_loss,advanced,day3,arms,bicep curl,3,6-8
+muscle_gain,advanced,day3,legs,lunges,5,6-8
+muscle_gain,advanced,day2,chest,chest fly,4,6-8
+strength,advanced,day2,legs,squat,3,6-8
+strength,beginner,day3,shoulders,lateral raise,4,6-8
+endurance,advanced,day4,shoulders,lateral raise,5,10-12
+muscle_gain,beginner,day2,back,lat pulldown,4,12-15
+muscle_gain,advanced,day3,back,lat pulldown,3,8-10
+muscle_gain,beginner,day1,full_body,mountain climbers,5,8-10
+strength,advanced,day2,arms,tricep dips,5,12-15
+weight_loss,advanced,day4,back,lat pulldown,4,8-10
+muscle_gain,beginner,day4,full_body,jump squats,3,8-10
+muscle_gain,beginner,day4,full_body,burpees,4,15-20
+strength,advanced,day2,back,pull ups,4,12-15
+weight_loss,advanced,day5,legs,squat,5,12-15
+weight_loss,beginner,day1,core,russian twist,5,6-8
+weight_loss,advanced,day1,legs,romanian deadlift,4,6-8
+strength,beginner,day2,arms,bicep curl,4,10-12
+muscle_gain,advanced,day3,core,plank,5,15-20
+weight_loss,intermediate,day4,legs,romanian deadlift,5,8-10
+endurance,advanced,day3,back,pull ups,5,8-10
+weight_loss,intermediate,day4,core,plank,4,15-20
+weight_loss,advanced,day1,arms,hammer curl,5,6-8
+weight_loss,advanced,day5,legs,romanian deadlift,3,10-12
+endurance,beginner,day4,shoulders,arnold press,4,10-12
+endurance,intermediate,day1,arms,tricep dips,5,12-15
+muscle_gain,advanced,day4,chest,incline dumbbell press,5,10-12
+strength,advanced,day4,core,russian twist,4,15-20
+muscle_gain,beginner,day1,full_body,jump squats,4,12-15
+endurance,intermediate,day2,full_body,mountain climbers,3,8-10
+weight_loss,beginner,day1,chest,push ups,3,15-20
+muscle_gain,advanced,day3,chest,bench press,4,6-8
+weight_loss,beginner,day1,arms,bicep curl,5,8-10
+muscle_gain,advanced,day2,chest,push ups,5,10-12
+strength,advanced,day3,full_body,kettlebell swing,4,12-15
+weight_loss,advanced,day5,arms,tricep dips,3,8-10
+muscle_gain,intermediate,day4,shoulders,front raise,4,15-20
+weight_loss,advanced,day2,back,pull ups,5,10-12
+strength,beginner,day2,arms,tricep pushdown,3,8-10
+muscle_gain,advanced,day5,core,plank,3,10-12
+strength,beginner,day1,core,plank,4,8-10
+weight_loss,intermediate,day1,full_body,kettlebell swing,4,6-8
+muscle_gain,advanced,day4,back,pull ups,4,10-12
+weight_loss,intermediate,day2,arms,tricep pushdown,5,15-20
+weight_loss,advanced,day3,legs,squat,3,6-8
+endurance,advanced,day2,chest,incline dumbbell press,5,8-10
+muscle_gain,intermediate,day4,back,pull ups,5,8-10
+strength,intermediate,day4,arms,tricep pushdown,4,12-15
+muscle_gain,advanced,day1,back,barbell row,5,15-20
+endurance,beginner,day5,full_body,mountain climbers,4,12-15
+weight_loss,advanced,day3,arms,hammer curl,4,8-10
+endurance,beginner,day3,full_body,jump squats,4,8-10
+endurance,intermediate,day4,full_body,kettlebell swing,4,8-10
+weight_loss,advanced,day1,back,seated cable row,4,8-10
+strength,advanced,day4,shoulders,arnold press,4,12-15
+strength,intermediate,day1,core,leg raises,4,15-20
+endurance,beginner,day5,arms,tricep pushdown,5,6-8
+endurance,beginner,day1,full_body,jump squats,5,6-8
+endurance,beginner,day3,back,seated cable row,5,15-20
+muscle_gain,intermediate,day4,full_body,burpees,4,10-12
+muscle_gain,intermediate,day5,arms,hammer curl,4,10-12
+strength,advanced,day4,shoulders,front raise,3,6-8
+weight_loss,advanced,day4,arms,tricep pushdown,3,15-20
+muscle_gain,advanced,day3,core,russian twist,3,8-10
+weight_loss,advanced,day3,arms,tricep pushdown,3,10-12
+strength,advanced,day5,back,lat pulldown,4,15-20
+muscle_gain,advanced,day2,legs,lunges,4,6-8
+endurance,beginner,day3,full_body,mountain climbers,4,12-15
+endurance,intermediate,day2,back,seated cable row,5,6-8
+endurance,advanced,day3,shoulders,arnold press,5,8-10
+weight_loss,beginner,day3,full_body,kettlebell swing,3,15-20
+muscle_gain,intermediate,day1,full_body,kettlebell swing,5,12-15
+endurance,beginner,day1,core,plank,5,10-12
+muscle_gain,beginner,day2,full_body,mountain climbers,3,8-10
+muscle_gain,beginner,day1,full_body,burpees,4,15-20
+strength,advanced,day1,core,sit ups,5,8-10
+weight_loss,intermediate,day2,arms,tricep pushdown,5,10-12
+weight_loss,intermediate,day1,legs,romanian deadlift,3,8-10
+endurance,advanced,day1,arms,tricep dips,4,6-8
+strength,advanced,day4,arms,tricep pushdown,4,10-12
+muscle_gain,advanced,day5,legs,lunges,5,15-20
+endurance,advanced,day4,legs,lunges,3,15-20
+endurance,intermediate,day2,arms,tricep dips,3,8-10
+strength,advanced,day3,shoulders,arnold press,3,10-12
+strength,advanced,day5,arms,tricep pushdown,4,6-8
+muscle_gain,beginner,day5,legs,romanian deadlift,4,15-20
+endurance,intermediate,day1,full_body,jump squats,5,6-8
+muscle_gain,advanced,day5,arms,tricep pushdown,5,6-8
+weight_loss,beginner,day4,arms,bicep curl,4,10-12
+muscle_gain,advanced,day1,arms,bicep curl,5,12-15
+muscle_gain,intermediate,day2,full_body,jump squats,5,8-10
+muscle_gain,advanced,day3,legs,romanian deadlift,4,6-8
+muscle_gain,beginner,day1,chest,chest fly,3,8-10
+weight_loss,beginner,day2,arms,tricep dips,4,12-15
+strength,beginner,day5,shoulders,front raise,3,6-8
+endurance,intermediate,day3,full_body,kettlebell swing,4,12-15
+strength,advanced,day3,full_body,jump squats,5,12-15
+endurance,advanced,day1,core,sit ups,4,10-12
+weight_loss,intermediate,day4,legs,lunges,4,10-12
+weight_loss,intermediate,day2,legs,leg press,5,10-12
+endurance,intermediate,day4,legs,lunges,3,12-15
+strength,beginner,day5,core,plank,5,8-10
+muscle_gain,beginner,day1,full_body,mountain climbers,3,15-20
+muscle_gain,beginner,day4,arms,hammer curl,5,12-15
+muscle_gain,advanced,day3,arms,hammer curl,3,10-12
+strength,advanced,day2,back,seated cable row,5,6-8
+endurance,advanced,day2,full_body,burpees,5,15-20
+strength,intermediate,day1,legs,romanian deadlift,5,12-15
+endurance,advanced,day4,core,russian twist,5,6-8
+endurance,advanced,day3,chest,incline dumbbell press,4,12-15
+muscle_gain,advanced,day4,full_body,mountain climbers,5,15-20
+muscle_gain,advanced,day4,legs,squat,4,8-10
+muscle_gain,beginner,day3,arms,hammer curl,4,12-15
+strength,intermediate,day1,chest,chest fly,4,10-12
+strength,beginner,day1,shoulders,lateral raise,3,8-10
+muscle_gain,advanced,day2,shoulders,front raise,4,10-12
+strength,advanced,day4,back,lat pulldown,4,12-15
+endurance,intermediate,day1,shoulders,overhead press,5,15-20
+weight_loss,intermediate,day1,legs,romanian deadlift,4,12-15
+weight_loss,beginner,day4,core,leg raises,5,6-8
+weight_loss,beginner,day1,chest,bench press,4,8-10
+muscle_gain,beginner,day5,arms,hammer curl,5,8-10
+weight_loss,beginner,day3,chest,chest fly,5,15-20
+strength,beginner,day2,chest,bench press,5,12-15
+strength,beginner,day2,back,seated cable row,5,6-8
+endurance,beginner,day4,back,lat pulldown,5,12-15
+weight_loss,beginner,day5,core,russian twist,3,6-8
+endurance,intermediate,day4,shoulders,overhead press,3,8-10
+endurance,advanced,day4,arms,tricep pushdown,5,8-10
+strength,beginner,day3,back,seated cable row,3,15-20
+muscle_gain,beginner,day5,chest,bench press,5,15-20
+endurance,advanced,day2,back,barbell row,4,15-20
+weight_loss,beginner,day5,arms,tricep dips,4,10-12
+muscle_gain,intermediate,day2,core,leg raises,5,15-20
+weight_loss,advanced,day3,full_body,kettlebell swing,3,8-10
+weight_loss,beginner,day4,full_body,kettlebell swing,3,8-10
+weight_loss,advanced,day5,shoulders,front raise,4,10-12
+weight_loss,beginner,day1,legs,leg press,5,10-12
+strength,beginner,day5,arms,hammer curl,5,15-20
+weight_loss,beginner,day2,legs,leg press,4,6-8
+muscle_gain,beginner,day5,core,plank,4,8-10
+muscle_gain,beginner,day2,arms,tricep dips,4,6-8
+endurance,intermediate,day5,legs,romanian deadlift,4,15-20
+weight_loss,advanced,day1,shoulders,lateral raise,5,8-10
+strength,advanced,day5,core,russian twist,4,12-15
+weight_loss,intermediate,day5,legs,lunges,5,15-20
+muscle_gain,advanced,day3,shoulders,overhead press,5,8-10
+weight_loss,intermediate,day4,shoulders,front raise,4,8-10
+strength,beginner,day1,shoulders,lateral raise,4,6-8
+strength,intermediate,day4,legs,lunges,3,10-12
+weight_loss,advanced,day3,back,seated cable row,5,12-15
+weight_loss,advanced,day1,full_body,jump squats,5,15-20
+strength,intermediate,day1,shoulders,front raise,5,15-20
+weight_loss,intermediate,day3,legs,lunges,5,6-8
+endurance,beginner,day2,back,seated cable row,3,8-10
+weight_loss,intermediate,day4,back,barbell row,4,6-8
+weight_loss,beginner,day2,chest,bench press,3,6-8
+muscle_gain,beginner,day4,chest,chest fly,5,15-20
+weight_loss,advanced,day3,legs,romanian deadlift,3,8-10
+endurance,beginner,day2,arms,bicep curl,3,8-10
+endurance,beginner,day3,back,barbell row,3,12-15
+weight_loss,intermediate,day2,back,seated cable row,3,8-10
+muscle_gain,intermediate,day2,legs,squat,5,10-12
+endurance,intermediate,day4,core,plank,3,10-12
+weight_loss,advanced,day1,legs,squat,4,12-15
+weight_loss,intermediate,day4,chest,incline dumbbell press,4,15-20
+strength,intermediate,day3,back,barbell row,5,8-10
+strength,beginner,day1,core,plank,3,15-20
+strength,intermediate,day3,back,barbell row,5,15-20
+muscle_gain,advanced,day2,core,russian twist,4,12-15
+weight_loss,beginner,day5,core,plank,4,12-15
+strength,intermediate,day1,shoulders,overhead press,5,15-20
+weight_loss,beginner,day3,full_body,kettlebell swing,4,15-20
+endurance,advanced,day3,arms,tricep dips,3,8-10
+weight_loss,beginner,day5,chest,chest fly,4,10-12
+strength,advanced,day2,chest,bench press,5,12-15
+endurance,beginner,day1,back,pull ups,5,6-8
+muscle_gain,advanced,day2,full_body,jump squats,5,10-12
+endurance,advanced,day4,shoulders,lateral raise,3,6-8
+muscle_gain,intermediate,day4,shoulders,lateral raise,3,15-20
+weight_loss,intermediate,day5,full_body,jump squats,3,6-8
+endurance,advanced,day5,legs,squat,5,15-20
+muscle_gain,beginner,day1,full_body,mountain climbers,4,12-15
+endurance,advanced,day2,arms,hammer curl,4,6-8
+strength,advanced,day5,back,seated cable row,4,10-12
+strength,intermediate,day2,arms,tricep dips,4,15-20
+muscle_gain,intermediate,day4,full_body,burpees,3,12-15
+endurance,advanced,day4,arms,bicep curl,5,12-15
+endurance,intermediate,day4,full_body,jump squats,5,15-20
+muscle_gain,advanced,day1,shoulders,lateral raise,4,8-10
+weight_loss,intermediate,day1,full_body,kettlebell swing,5,10-12
+endurance,beginner,day4,full_body,burpees,3,12-15
+endurance,intermediate,day1,chest,incline dumbbell press,3,15-20
+muscle_gain,advanced,day3,legs,squat,5,8-10
+weight_loss,intermediate,day2,legs,romanian deadlift,3,15-20
+weight_loss,advanced,day2,back,seated cable row,5,12-15
+muscle_gain,beginner,day1,arms,tricep dips,4,6-8
+weight_loss,beginner,day1,legs,romanian deadlift,3,12-15
+endurance,beginner,day2,shoulders,overhead press,3,10-12
+weight_loss,intermediate,day4,back,seated cable row,4,8-10
+endurance,intermediate,day2,arms,tricep dips,3,6-8
+muscle_gain,intermediate,day2,legs,squat,3,10-12
+muscle_gain,beginner,day2,shoulders,overhead press,3,10-12
+muscle_gain,intermediate,day4,full_body,mountain climbers,3,15-20
+weight_loss,intermediate,day5,back,lat pulldown,3,8-10
+weight_loss,advanced,day4,shoulders,overhead press,5,15-20
+endurance,beginner,day1,arms,bicep curl,4,6-8
+weight_loss,advanced,day1,back,lat pulldown,3,10-12
+weight_loss,advanced,day2,legs,squat,4,10-12
+muscle_gain,beginner,day2,arms,bicep curl,4,10-12
+strength,beginner,day4,arms,tricep dips,5,15-20
+muscle_gain,advanced,day2,core,sit ups,4,12-15
+endurance,advanced,day5,shoulders,overhead press,4,6-8
+weight_loss,intermediate,day4,core,leg raises,3,15-20
+endurance,advanced,day4,arms,tricep pushdown,3,12-15
+muscle_gain,beginner,day4,core,plank,4,8-10
+strength,intermediate,day3,full_body,kettlebell swing,5,10-12
+endurance,beginner,day4,legs,leg press,4,8-10
+weight_loss,advanced,day3,chest,bench press,3,10-12
+weight_loss,beginner,day3,back,seated cable row,5,8-10
+weight_loss,advanced,day3,core,sit ups,4,6-8
+weight_loss,beginner,day3,back,barbell row,4,10-12
+endurance,advanced,day4,legs,romanian deadlift,4,12-15
+muscle_gain,beginner,day4,back,seated cable row,3,6-8
+strength,beginner,day4,chest,push ups,5,12-15
+muscle_gain,intermediate,day2,arms,tricep dips,4,8-10
+muscle_gain,beginner,day1,legs,lunges,3,6-8
+endurance,advanced,day3,chest,push ups,3,6-8
+weight_loss,intermediate,day3,back,pull ups,5,15-20
+weight_loss,advanced,day5,chest,incline dumbbell press,5,15-20
+endurance,intermediate,day5,chest,push ups,4,6-8
+muscle_gain,advanced,day5,chest,push ups,3,10-12
+strength,beginner,day1,back,pull ups,5,10-12
+endurance,intermediate,day4,core,leg raises,5,12-15
+muscle_gain,advanced,day4,full_body,mountain climbers,3,12-15
+endurance,intermediate,day3,arms,tricep dips,3,15-20
+strength,advanced,day1,legs,lunges,4,12-15
+strength,beginner,day5,legs,squat,4,8-10
+strength,advanced,day3,back,lat pulldown,5,15-20
+muscle_gain,beginner,day2,chest,incline dumbbell press,5,10-12
+endurance,intermediate,day4,arms,bicep curl,4,6-8
+strength,advanced,day1,chest,chest fly,5,6-8
+strength,intermediate,day5,chest,chest fly,3,15-20
+muscle_gain,advanced,day1,shoulders,overhead press,3,10-12
+strength,intermediate,day5,back,seated cable row,4,6-8
+muscle_gain,advanced,day5,chest,bench press,5,15-20
+weight_loss,intermediate,day5,chest,incline dumbbell press,4,15-20
+strength,intermediate,day4,arms,bicep curl,3,8-10
+strength,beginner,day5,core,leg raises,4,8-10
+muscle_gain,intermediate,day4,chest,chest fly,5,8-10
+muscle_gain,beginner,day3,chest,bench press,3,6-8
+weight_loss,beginner,day1,full_body,jump squats,3,10-12
+strength,beginner,day3,full_body,kettlebell swing,3,12-15
+strength,intermediate,day4,legs,lunges,5,8-10
+endurance,intermediate,day3,legs,leg press,4,10-12
+muscle_gain,advanced,day1,shoulders,lateral raise,4,12-15
+endurance,intermediate,day2,legs,squat,3,15-20
+muscle_gain,intermediate,day1,arms,bicep curl,5,10-12
+endurance,intermediate,day2,arms,tricep pushdown,5,10-12
+weight_loss,intermediate,day3,shoulders,front raise,3,6-8
+weight_loss,advanced,day4,chest,incline dumbbell press,4,15-20
+muscle_gain,beginner,day1,legs,squat,4,10-12
+weight_loss,intermediate,day3,full_body,mountain climbers,4,6-8
+weight_loss,beginner,day2,arms,hammer curl,5,12-15
+weight_loss,intermediate,day3,back,lat pulldown,4,8-10
+strength,advanced,day1,core,plank,3,12-15
+muscle_gain,intermediate,day3,core,sit ups,4,6-8
+weight_loss,beginner,day1,full_body,burpees,5,8-10
+strength,advanced,day1,arms,hammer curl,3,8-10
+weight_loss,intermediate,day1,legs,leg press,4,6-8
+muscle_gain,intermediate,day3,chest,push ups,5,10-12
+endurance,intermediate,day4,chest,push ups,4,8-10
+muscle_gain,intermediate,day2,legs,squat,4,12-15
+endurance,intermediate,day1,chest,incline dumbbell press,3,15-20
+muscle_gain,beginner,day2,arms,tricep dips,5,12-15
+strength,advanced,day2,arms,tricep dips,4,8-10
+strength,intermediate,day2,back,pull ups,3,8-10
+muscle_gain,beginner,day2,full_body,kettlebell swing,3,8-10
+endurance,intermediate,day3,core,leg raises,5,8-10
+muscle_gain,beginner,day2,shoulders,overhead press,5,8-10
+muscle_gain,intermediate,day5,arms,bicep curl,3,8-10
+endurance,advanced,day5,back,lat pulldown,5,15-20
+weight_loss,advanced,day3,legs,leg press,5,6-8
+weight_loss,beginner,day3,core,sit ups,3,15-20
+endurance,advanced,day3,shoulders,lateral raise,5,6-8
+muscle_gain,beginner,day3,back,pull ups,4,12-15
+muscle_gain,beginner,day5,shoulders,lateral raise,4,10-12
+endurance,intermediate,day5,full_body,kettlebell swing,3,12-15
+strength,advanced,day5,shoulders,arnold press,4,15-20
+strength,beginner,day1,full_body,burpees,5,15-20
+muscle_gain,advanced,day2,shoulders,lateral raise,4,6-8
+endurance,intermediate,day4,shoulders,arnold press,4,15-20
+weight_loss,advanced,day5,chest,incline dumbbell press,4,10-12
+muscle_gain,advanced,day4,back,lat pulldown,4,10-12
+muscle_gain,intermediate,day1,chest,bench press,5,12-15
+strength,intermediate,day3,full_body,burpees,4,8-10
+weight_loss,beginner,day3,full_body,jump squats,3,6-8
+strength,advanced,day5,chest,bench press,4,6-8
+strength,beginner,day1,core,plank,4,6-8
+strength,beginner,day2,core,leg raises,3,12-15
+weight_loss,beginner,day5,legs,squat,3,15-20
+muscle_gain,beginner,day2,core,leg raises,4,15-20
+endurance,advanced,day1,core,leg raises,3,12-15
+strength,intermediate,day1,arms,tricep pushdown,4,6-8
+muscle_gain,intermediate,day3,legs,leg press,5,8-10
+strength,beginner,day1,chest,bench press,4,8-10
+muscle_gain,advanced,day3,arms,bicep curl,3,12-15
+weight_loss,beginner,day5,chest,chest fly,4,12-15
+endurance,intermediate,day4,full_body,mountain climbers,4,6-8
+strength,beginner,day2,back,pull ups,3,8-10
+muscle_gain,intermediate,day5,core,sit ups,5,15-20
+strength,intermediate,day5,legs,leg press,3,10-12
+strength,beginner,day3,shoulders,front raise,3,12-15
+muscle_gain,beginner,day2,arms,bicep curl,4,6-8
+endurance,beginner,day1,shoulders,lateral raise,4,15-20
+endurance,beginner,day5,arms,bicep curl,4,8-10
+weight_loss,advanced,day4,core,sit ups,3,8-10
+endurance,intermediate,day3,arms,tricep pushdown,3,15-20
+strength,beginner,day5,chest,incline dumbbell press,4,8-10
+strength,beginner,day3,legs,romanian deadlift,5,8-10
+muscle_gain,advanced,day5,full_body,jump squats,3,8-10
+endurance,beginner,day5,back,barbell row,4,6-8
+endurance,beginner,day4,full_body,jump squats,3,6-8
+strength,beginner,day2,full_body,kettlebell swing,4,15-20
+weight_loss,intermediate,day2,chest,incline dumbbell press,4,10-12
+endurance,intermediate,day5,arms,bicep curl,4,10-12
+strength,beginner,day3,back,pull ups,3,15-20
+weight_loss,advanced,day3,core,russian twist,3,8-10
+endurance,advanced,day1,back,lat pulldown,4,10-12
+endurance,advanced,day5,back,barbell row,4,10-12
+endurance,beginner,day3,legs,leg press,3,8-10
+endurance,advanced,day4,full_body,kettlebell swing,3,10-12
+weight_loss,advanced,day4,chest,chest fly,3,10-12
+muscle_gain,intermediate,day5,full_body,kettlebell swing,4,6-8
+muscle_gain,advanced,day2,core,leg raises,4,6-8
+strength,advanced,day1,legs,romanian deadlift,4,6-8
+endurance,intermediate,day3,arms,bicep curl,3,15-20
+endurance,beginner,day1,shoulders,arnold press,3,8-10
+muscle_gain,intermediate,day1,full_body,jump squats,5,6-8
+endurance,beginner,day4,core,russian twist,5,6-8
+muscle_gain,beginner,day3,arms,tricep pushdown,5,12-15
+endurance,beginner,day4,full_body,burpees,5,10-12
+weight_loss,beginner,day2,chest,bench press,4,6-8
+endurance,intermediate,day3,back,seated cable row,3,15-20
+strength,beginner,day3,full_body,mountain climbers,5,12-15
+weight_loss,advanced,day1,shoulders,overhead press,5,15-20
+endurance,advanced,day5,chest,incline dumbbell press,3,12-15
+endurance,advanced,day4,shoulders,front raise,4,6-8
+endurance,advanced,day3,back,seated cable row,5,15-20
+endurance,intermediate,day3,shoulders,arnold press,3,15-20
+weight_loss,advanced,day3,back,pull ups,4,15-20
+strength,advanced,day4,chest,incline dumbbell press,3,6-8
+strength,advanced,day4,full_body,burpees,5,15-20
+endurance,beginner,day1,core,sit ups,5,15-20
+weight_loss,beginner,day1,back,barbell row,4,8-10
+strength,advanced,day3,core,plank,3,8-10
+weight_loss,beginner,day2,full_body,mountain climbers,4,15-20
+endurance,advanced,day5,chest,chest fly,4,8-10
+weight_loss,advanced,day3,legs,lunges,4,10-12
+strength,advanced,day5,legs,leg press,5,8-10
+endurance,intermediate,day4,arms,bicep curl,3,12-15
+strength,advanced,day2,core,plank,4,15-20
+weight_loss,advanced,day4,legs,squat,4,6-8
+strength,beginner,day2,full_body,jump squats,3,12-15
+strength,advanced,day5,chest,incline dumbbell press,5,6-8
+weight_loss,beginner,day4,back,pull ups,4,15-20
+endurance,intermediate,day4,chest,chest fly,4,15-20
+endurance,advanced,day1,legs,lunges,3,15-20
+muscle_gain,beginner,day5,legs,leg press,4,6-8
+muscle_gain,intermediate,day1,legs,squat,5,6-8
+weight_loss,beginner,day1,full_body,kettlebell swing,4,6-8
+weight_loss,advanced,day5,arms,tricep dips,5,12-15
+endurance,advanced,day5,back,barbell row,5,6-8
+muscle_gain,beginner,day1,arms,bicep curl,5,10-12
+weight_loss,advanced,day4,back,barbell row,4,15-20
+endurance,advanced,day5,chest,chest fly,4,15-20
+muscle_gain,advanced,day3,core,plank,4,15-20
+endurance,intermediate,day4,back,lat pulldown,4,15-20
+muscle_gain,intermediate,day1,back,pull ups,5,10-12
+weight_loss,beginner,day2,core,sit ups,4,8-10
+strength,intermediate,day4,chest,bench press,5,6-8
+muscle_gain,intermediate,day4,shoulders,overhead press,5,12-15
+strength,beginner,day2,legs,squat,4,10-12
+endurance,intermediate,day2,core,russian twist,4,12-15
+muscle_gain,beginner,day3,legs,squat,3,12-15
+strength,advanced,day3,core,sit ups,5,12-15
+weight_loss,intermediate,day3,full_body,kettlebell swing,4,8-10
+muscle_gain,intermediate,day5,legs,squat,3,6-8
+strength,advanced,day2,back,barbell row,5,10-12
+strength,advanced,day2,legs,leg press,4,15-20
+endurance,advanced,day2,full_body,burpees,5,10-12
+weight_loss,advanced,day1,shoulders,lateral raise,4,15-20
+strength,beginner,day3,back,barbell row,3,15-20
+muscle_gain,advanced,day4,core,russian twist,4,10-12
+endurance,beginner,day2,legs,lunges,4,6-8
+endurance,advanced,day3,full_body,jump squats,5,10-12
+endurance,advanced,day4,arms,tricep pushdown,4,10-12
+endurance,advanced,day5,core,russian twist,3,10-12
+strength,intermediate,day2,shoulders,front raise,3,8-10
+muscle_gain,advanced,day5,core,plank,5,12-15
+endurance,advanced,day1,legs,squat,4,10-12
+strength,intermediate,day5,arms,tricep pushdown,5,6-8
+endurance,advanced,day3,chest,chest fly,3,8-10
+muscle_gain,intermediate,day2,arms,tricep pushdown,4,12-15
+muscle_gain,intermediate,day3,full_body,jump squats,4,6-8
+strength,advanced,day2,chest,bench press,5,10-12
+muscle_gain,intermediate,day1,shoulders,arnold press,4,10-12
+strength,advanced,day2,shoulders,front raise,3,6-8
+weight_loss,beginner,day3,core,sit ups,4,15-20
+muscle_gain,beginner,day4,arms,bicep curl,5,10-12
+muscle_gain,intermediate,day2,core,plank,4,6-8
+weight_loss,beginner,day3,shoulders,lateral raise,5,12-15
+weight_loss,intermediate,day5,shoulders,arnold press,5,10-12
+strength,advanced,day3,legs,leg press,4,12-15
+muscle_gain,intermediate,day5,full_body,jump squats,3,10-12
+strength,beginner,day4,chest,chest fly,3,12-15
+muscle_gain,intermediate,day4,arms,tricep dips,3,8-10
+weight_loss,advanced,day1,core,leg raises,5,10-12
+muscle_gain,advanced,day3,arms,tricep pushdown,3,12-15
+muscle_gain,advanced,day5,shoulders,lateral raise,5,12-15
+muscle_gain,advanced,day2,arms,tricep dips,5,10-12
+endurance,beginner,day1,full_body,kettlebell swing,4,6-8
+weight_loss,advanced,day5,shoulders,overhead press,4,8-10
+muscle_gain,advanced,day1,shoulders,arnold press,4,6-8
+muscle_gain,intermediate,day2,shoulders,lateral raise,4,6-8
+weight_loss,beginner,day5,back,seated cable row,3,8-10
+endurance,beginner,day4,shoulders,front raise,5,10-12
+strength,intermediate,day1,shoulders,overhead press,5,12-15
+muscle_gain,advanced,day5,legs,romanian deadlift,3,15-20
+endurance,beginner,day3,chest,push ups,5,10-12
+weight_loss,intermediate,day2,back,pull ups,4,6-8
+muscle_gain,intermediate,day5,legs,romanian deadlift,3,10-12
+weight_loss,intermediate,day2,arms,tricep dips,5,10-12
+muscle_gain,beginner,day4,core,leg raises,3,8-10
+weight_loss,advanced,day2,chest,bench press,3,10-12
+endurance,intermediate,day3,chest,chest fly,4,6-8
+endurance,intermediate,day2,full_body,jump squats,4,15-20
+strength,beginner,day3,back,seated cable row,3,8-10
+endurance,beginner,day5,arms,bicep curl,5,12-15
+endurance,advanced,day4,core,plank,4,15-20
+strength,intermediate,day5,full_body,jump squats,4,12-15
+weight_loss,advanced,day3,chest,incline dumbbell press,4,12-15
+endurance,intermediate,day4,arms,tricep dips,4,12-15
+muscle_gain,beginner,day5,legs,leg press,5,15-20
+weight_loss,beginner,day1,back,seated cable row,3,8-10
+weight_loss,beginner,day2,chest,chest fly,5,10-12
+endurance,advanced,day5,full_body,burpees,4,6-8
+muscle_gain,advanced,day5,full_body,jump squats,5,6-8
+endurance,advanced,day5,shoulders,arnold press,4,15-20
+strength,intermediate,day5,chest,push ups,4,12-15
+muscle_gain,beginner,day3,back,seated cable row,5,12-15
+endurance,advanced,day1,chest,bench press,4,10-12
+weight_loss,intermediate,day2,legs,romanian deadlift,4,12-15
+muscle_gain,advanced,day5,full_body,kettlebell swing,5,6-8
+strength,intermediate,day3,legs,romanian deadlift,3,10-12
+weight_loss,advanced,day1,arms,tricep dips,3,8-10
+endurance,advanced,day1,shoulders,lateral raise,3,12-15
+strength,intermediate,day3,shoulders,lateral raise,4,12-15
+strength,advanced,day3,full_body,mountain climbers,5,8-10
+strength,beginner,day3,full_body,mountain climbers,4,12-15
+strength,advanced,day5,full_body,jump squats,4,15-20
+muscle_gain,beginner,day2,full_body,burpees,5,6-8
+weight_loss,beginner,day4,shoulders,arnold press,4,15-20
+endurance,intermediate,day2,shoulders,front raise,3,15-20
+muscle_gain,beginner,day3,full_body,kettlebell swing,4,6-8
+weight_loss,intermediate,day5,full_body,jump squats,5,6-8
+weight_loss,intermediate,day3,shoulders,overhead press,5,12-15
+weight_loss,beginner,day1,arms,tricep pushdown,3,15-20
+endurance,advanced,day1,arms,tricep dips,5,12-15
+weight_loss,advanced,day4,back,barbell row,4,12-15
+strength,beginner,day2,core,sit ups,3,8-10
+muscle_gain,beginner,day1,legs,lunges,4,6-8
+weight_loss,advanced,day4,core,leg raises,4,8-10
+muscle_gain,intermediate,day4,arms,bicep curl,3,6-8
+strength,beginner,day3,chest,incline dumbbell press,5,6-8
+muscle_gain,intermediate,day1,legs,leg press,5,12-15
+weight_loss,intermediate,day3,chest,chest fly,4,15-20
+endurance,intermediate,day1,core,plank,4,10-12
+weight_loss,beginner,day2,full_body,burpees,3,12-15
+muscle_gain,intermediate,day2,full_body,kettlebell swing,4,6-8
+endurance,advanced,day3,full_body,jump squats,5,8-10
+weight_loss,advanced,day1,full_body,kettlebell swing,5,10-12
+strength,beginner,day1,shoulders,overhead press,5,8-10
+weight_loss,beginner,day3,back,barbell row,5,15-20
+muscle_gain,advanced,day4,chest,bench press,5,15-20
+muscle_gain,advanced,day1,arms,hammer curl,3,15-20
+strength,advanced,day4,core,sit ups,3,12-15
+weight_loss,beginner,day1,shoulders,overhead press,4,6-8
+muscle_gain,intermediate,day2,shoulders,lateral raise,3,15-20
+muscle_gain,beginner,day2,shoulders,lateral raise,5,8-10
+strength,intermediate,day2,full_body,mountain climbers,4,12-15
+weight_loss,intermediate,day4,legs,romanian deadlift,4,8-10
+muscle_gain,advanced,day4,chest,push ups,4,6-8
+weight_loss,advanced,day2,arms,hammer curl,5,12-15
+endurance,intermediate,day2,chest,chest fly,4,6-8
+muscle_gain,intermediate,day4,arms,bicep curl,5,6-8
+strength,beginner,day4,full_body,jump squats,4,10-12
+weight_loss,advanced,day5,shoulders,overhead press,4,10-12
+muscle_gain,intermediate,day2,legs,lunges,4,12-15
+strength,beginner,day3,legs,squat,4,15-20
+endurance,intermediate,day2,full_body,jump squats,3,8-10
+strength,intermediate,day5,arms,tricep dips,5,8-10
+strength,intermediate,day3,legs,squat,4,6-8
+strength,advanced,day3,core,plank,3,6-8
+endurance,intermediate,day3,back,pull ups,3,10-12
+weight_loss,intermediate,day5,arms,hammer curl,4,10-12
+muscle_gain,beginner,day5,chest,push ups,4,10-12
+muscle_gain,intermediate,day1,full_body,kettlebell swing,4,15-20
+muscle_gain,intermediate,day4,legs,lunges,5,15-20
+muscle_gain,intermediate,day5,chest,chest fly,3,10-12
+endurance,advanced,day4,shoulders,lateral raise,5,6-8
+muscle_gain,beginner,day3,legs,squat,5,10-12
+strength,intermediate,day2,arms,bicep curl,3,8-10
+weight_loss,intermediate,day3,legs,leg press,5,12-15
+endurance,beginner,day5,shoulders,overhead press,3,6-8
+endurance,beginner,day5,legs,lunges,4,15-20
+strength,advanced,day2,legs,squat,4,6-8
+muscle_gain,advanced,day2,legs,squat,5,15-20
+strength,advanced,day1,chest,incline dumbbell press,4,8-10
+weight_loss,advanced,day1,shoulders,arnold press,5,12-15
+strength,beginner,day1,full_body,jump squats,3,6-8
+strength,beginner,day1,arms,tricep pushdown,5,12-15
+endurance,advanced,day1,legs,leg press,5,10-12
+strength,beginner,day1,back,barbell row,3,10-12
+endurance,intermediate,day5,shoulders,arnold press,3,10-12
+strength,beginner,day5,shoulders,lateral raise,5,10-12
+endurance,advanced,day3,back,lat pulldown,3,8-10
+weight_loss,advanced,day4,legs,squat,3,10-12
+endurance,advanced,day2,arms,bicep curl,5,8-10
+weight_loss,beginner,day3,arms,tricep pushdown,3,12-15
+weight_loss,advanced,day3,full_body,kettlebell swing,5,10-12
+weight_loss,advanced,day2,full_body,jump squats,5,8-10
+weight_loss,beginner,day1,back,pull ups,3,8-10
+muscle_gain,intermediate,day2,core,leg raises,3,15-20
+strength,advanced,day2,arms,bicep curl,3,12-15
+muscle_gain,advanced,day2,chest,incline dumbbell press,5,6-8
+endurance,beginner,day3,core,russian twist,3,8-10
+weight_loss,advanced,day2,legs,lunges,4,15-20
+muscle_gain,beginner,day3,shoulders,lateral raise,4,6-8
+strength,advanced,day1,shoulders,overhead press,3,12-15
+muscle_gain,beginner,day1,core,leg raises,4,6-8
+weight_loss,advanced,day2,chest,incline dumbbell press,5,6-8
+endurance,intermediate,day4,legs,squat,5,15-20
+muscle_gain,intermediate,day2,legs,romanian deadlift,4,6-8
+endurance,advanced,day3,chest,incline dumbbell press,4,6-8
+strength,intermediate,day2,legs,lunges,3,6-8
+strength,beginner,day1,arms,tricep pushdown,4,15-20
+weight_loss,intermediate,day2,shoulders,front raise,4,12-15
+weight_loss,advanced,day3,shoulders,overhead press,3,15-20
+weight_loss,advanced,day3,chest,bench press,5,6-8
+muscle_gain,beginner,day2,legs,leg press,5,8-10
+weight_loss,intermediate,day2,arms,tricep pushdown,4,12-15
+muscle_gain,advanced,day1,legs,lunges,4,15-20
+muscle_gain,beginner,day5,core,sit ups,4,12-15
+muscle_gain,advanced,day5,shoulders,overhead press,3,10-12
+muscle_gain,beginner,day5,core,plank,3,10-12
+muscle_gain,beginner,day1,full_body,kettlebell swing,3,12-15
+weight_loss,intermediate,day5,chest,incline dumbbell press,4,12-15
+weight_loss,intermediate,day3,chest,push ups,5,12-15
+endurance,intermediate,day1,legs,romanian deadlift,3,12-15
+endurance,beginner,day4,shoulders,arnold press,5,15-20
+weight_loss,advanced,day2,legs,squat,3,8-10
+strength,beginner,day4,shoulders,lateral raise,5,6-8
+endurance,beginner,day5,legs,leg press,4,6-8
+muscle_gain,intermediate,day3,core,russian twist,5,8-10
+strength,advanced,day3,legs,leg press,3,12-15
+endurance,advanced,day4,full_body,kettlebell swing,5,10-12
+muscle_gain,beginner,day2,chest,incline dumbbell press,3,6-8
+endurance,intermediate,day5,arms,hammer curl,5,6-8
+strength,beginner,day1,full_body,burpees,3,12-15
+endurance,advanced,day5,full_body,mountain climbers,5,6-8
+endurance,advanced,day2,shoulders,arnold press,5,6-8
+endurance,intermediate,day4,full_body,kettlebell swing,5,8-10
+muscle_gain,advanced,day3,legs,romanian deadlift,3,10-12
+strength,intermediate,day2,full_body,kettlebell swing,4,8-10
+weight_loss,advanced,day5,chest,chest fly,3,12-15
+endurance,beginner,day5,shoulders,arnold press,4,8-10
+muscle_gain,beginner,day1,core,russian twist,4,10-12
+strength,beginner,day1,core,sit ups,5,10-12
+weight_loss,intermediate,day3,full_body,mountain climbers,3,6-8
+weight_loss,beginner,day3,full_body,kettlebell swing,5,8-10
+weight_loss,advanced,day1,arms,hammer curl,4,12-15
+endurance,beginner,day2,back,seated cable row,4,10-12
+endurance,advanced,day5,full_body,kettlebell swing,4,10-12
+muscle_gain,intermediate,day3,legs,lunges,4,12-15
+strength,beginner,day2,arms,bicep curl,5,12-15
+weight_loss,intermediate,day1,chest,push ups,4,10-12
+muscle_gain,intermediate,day5,chest,push ups,3,10-12
+endurance,intermediate,day4,legs,lunges,4,10-12
+weight_loss,intermediate,day3,chest,incline dumbbell press,4,8-10
+muscle_gain,beginner,day2,arms,hammer curl,5,12-15
+endurance,advanced,day2,legs,leg press,4,15-20
+weight_loss,beginner,day4,shoulders,lateral raise,4,6-8
+weight_loss,intermediate,day2,core,sit ups,5,15-20
+endurance,advanced,day3,core,plank,5,12-15
+weight_loss,beginner,day4,legs,romanian deadlift,4,6-8
+endurance,beginner,day1,legs,leg press,5,15-20
+weight_loss,intermediate,day5,core,plank,5,12-15
+strength,intermediate,day5,chest,bench press,4,12-15
+endurance,advanced,day1,chest,bench press,4,6-8
+weight_loss,advanced,day1,legs,squat,3,6-8
+weight_loss,beginner,day2,full_body,mountain climbers,3,6-8
+strength,advanced,day2,shoulders,front raise,4,10-12
+weight_loss,beginner,day1,legs,squat,4,6-8
+weight_loss,beginner,day5,arms,bicep curl,3,15-20
+muscle_gain,intermediate,day5,arms,tricep pushdown,4,15-20
+strength,intermediate,day1,back,pull ups,5,6-8
+weight_loss,beginner,day2,full_body,mountain climbers,3,15-20
+muscle_gain,advanced,day4,chest,chest fly,5,15-20
+weight_loss,beginner,day5,core,sit ups,5,6-8
+endurance,beginner,day3,core,russian twist,3,8-10
+endurance,advanced,day2,shoulders,arnold press,5,15-20
+strength,intermediate,day2,legs,romanian deadlift,3,15-20
+endurance,beginner,day1,full_body,burpees,5,6-8
+endurance,beginner,day4,full_body,jump squats,5,6-8
+endurance,beginner,day1,core,leg raises,3,10-12
+strength,beginner,day2,shoulders,lateral raise,3,6-8
+weight_loss,intermediate,day5,chest,bench press,4,10-12
+weight_loss,advanced,day3,back,lat pulldown,3,8-10
+strength,intermediate,day1,shoulders,lateral raise,5,8-10
+strength,beginner,day3,core,sit ups,5,6-8
+strength,intermediate,day2,shoulders,overhead press,5,10-12
+muscle_gain,beginner,day3,core,sit ups,5,12-15
+weight_loss,beginner,day3,full_body,burpees,4,8-10
+strength,advanced,day2,chest,chest fly,4,6-8
+strength,beginner,day3,core,leg raises,3,8-10
+endurance,advanced,day3,full_body,burpees,3,10-12
+weight_loss,advanced,day1,arms,tricep dips,5,10-12
+weight_loss,beginner,day2,back,lat pulldown,3,15-20
+endurance,beginner,day2,legs,lunges,3,10-12
+weight_loss,advanced,day4,shoulders,front raise,5,6-8
+endurance,beginner,day1,chest,chest fly,5,8-10
+strength,intermediate,day3,back,pull ups,3,15-20
+muscle_gain,intermediate,day3,arms,tricep dips,5,10-12
+endurance,advanced,day5,shoulders,arnold press,4,10-12
+endurance,beginner,day1,full_body,jump squats,4,12-15
+muscle_gain,advanced,day5,back,seated cable row,5,10-12
+muscle_gain,beginner,day1,arms,tricep dips,4,8-10
+muscle_gain,beginner,day1,core,sit ups,5,6-8
+weight_loss,beginner,day3,full_body,mountain climbers,3,12-15
+muscle_gain,beginner,day1,core,sit ups,3,12-15
+weight_loss,advanced,day4,chest,incline dumbbell press,5,8-10
+strength,beginner,day5,shoulders,overhead press,5,10-12
+strength,beginner,day5,arms,tricep dips,4,12-15
+endurance,beginner,day1,legs,squat,5,6-8
+muscle_gain,advanced,day5,full_body,kettlebell swing,5,8-10
+muscle_gain,beginner,day3,chest,chest fly,5,6-8
+weight_loss,intermediate,day5,chest,push ups,4,15-20
+muscle_gain,intermediate,day3,back,barbell row,3,8-10
+weight_loss,advanced,day2,chest,bench press,4,15-20
+muscle_gain,advanced,day1,legs,romanian deadlift,3,8-10
+weight_loss,intermediate,day4,chest,push ups,4,6-8
+endurance,beginner,day2,back,pull ups,3,6-8
+strength,beginner,day5,full_body,burpees,3,8-10
+weight_loss,intermediate,day5,full_body,jump squats,5,6-8
+strength,beginner,day3,full_body,jump squats,3,6-8
+strength,advanced,day4,arms,bicep curl,5,8-10
+strength,beginner,day3,shoulders,lateral raise,5,12-15
+muscle_gain,intermediate,day1,legs,lunges,3,8-10
+strength,beginner,day5,arms,tricep dips,3,8-10
+muscle_gain,beginner,day3,arms,hammer curl,4,12-15
+strength,advanced,day3,back,seated cable row,3,8-10
+endurance,advanced,day2,core,sit ups,4,6-8
+endurance,advanced,day1,legs,lunges,3,6-8
+endurance,advanced,day5,full_body,jump squats,5,6-8
+endurance,advanced,day1,shoulders,overhead press,3,6-8
+endurance,beginner,day3,shoulders,lateral raise,3,15-20
+strength,advanced,day4,shoulders,arnold press,5,12-15
+weight_loss,advanced,day1,arms,hammer curl,4,10-12
+strength,intermediate,day1,chest,bench press,4,12-15
+muscle_gain,intermediate,day1,chest,bench press,4,10-12
+endurance,beginner,day2,arms,tricep dips,4,10-12
+strength,intermediate,day3,back,seated cable row,3,6-8
+strength,beginner,day2,arms,bicep curl,5,10-12
+strength,advanced,day5,shoulders,overhead press,4,15-20
+endurance,intermediate,day5,chest,chest fly,4,6-8
+strength,beginner,day2,core,plank,3,6-8
+weight_loss,beginner,day4,chest,incline dumbbell press,3,6-8
+endurance,advanced,day2,full_body,jump squats,5,6-8
+weight_loss,intermediate,day3,chest,push ups,3,15-20
+muscle_gain,intermediate,day1,legs,leg press,3,6-8
+muscle_gain,beginner,day4,arms,tricep dips,5,15-20
+muscle_gain,advanced,day2,core,sit ups,3,10-12
+endurance,beginner,day5,legs,squat,5,8-10
+strength,beginner,day3,core,sit ups,4,12-15
+strength,advanced,day1,core,russian twist,3,12-15
+endurance,beginner,day2,legs,lunges,5,8-10
+weight_loss,intermediate,day5,chest,chest fly,5,6-8
+strength,advanced,day1,full_body,burpees,4,8-10
+muscle_gain,beginner,day5,back,pull ups,5,8-10
+strength,beginner,day2,core,russian twist,3,15-20
+strength,advanced,day3,back,pull ups,5,8-10
+endurance,advanced,day3,full_body,mountain climbers,5,8-10
+endurance,intermediate,day1,core,sit ups,5,6-8
+endurance,beginner,day5,full_body,jump squats,5,8-10
+strength,advanced,day3,back,seated cable row,3,15-20
+weight_loss,advanced,day1,shoulders,arnold press,3,15-20
+endurance,advanced,day5,shoulders,lateral raise,5,10-12
+weight_loss,beginner,day5,arms,hammer curl,3,15-20
+muscle_gain,intermediate,day1,arms,tricep pushdown,3,12-15
+strength,intermediate,day5,full_body,mountain climbers,4,6-8
+strength,beginner,day1,core,sit ups,4,15-20
+strength,beginner,day5,full_body,kettlebell swing,4,10-12
+endurance,beginner,day5,full_body,mountain climbers,3,6-8
+strength,beginner,day1,full_body,mountain climbers,4,15-20
+weight_loss,advanced,day2,shoulders,front raise,5,8-10
+muscle_gain,beginner,day1,shoulders,overhead press,5,12-15
+strength,intermediate,day2,shoulders,front raise,5,6-8
+strength,intermediate,day5,full_body,burpees,5,6-8
+weight_loss,intermediate,day5,shoulders,front raise,4,6-8
+endurance,beginner,day4,back,barbell row,5,6-8
+strength,beginner,day5,shoulders,front raise,5,8-10
+endurance,advanced,day4,core,plank,3,8-10
+weight_loss,beginner,day3,full_body,mountain climbers,4,8-10
+weight_loss,beginner,day1,legs,lunges,4,8-10
+endurance,beginner,day4,core,leg raises,4,8-10
+strength,intermediate,day2,shoulders,overhead press,5,8-10
+endurance,beginner,day1,shoulders,overhead press,4,8-10
+endurance,intermediate,day5,core,sit ups,5,15-20
+strength,intermediate,day1,shoulders,front raise,4,15-20
+weight_loss,beginner,day3,arms,tricep pushdown,4,15-20
+endurance,beginner,day5,back,lat pulldown,3,6-8
+strength,intermediate,day5,chest,bench press,3,10-12
+endurance,intermediate,day2,back,lat pulldown,5,12-15
+weight_loss,advanced,day4,core,sit ups,4,8-10
+strength,advanced,day2,core,russian twist,4,12-15
+weight_loss,beginner,day1,legs,lunges,4,12-15
+muscle_gain,advanced,day5,chest,incline dumbbell press,3,6-8
+strength,advanced,day2,full_body,burpees,3,10-12
+endurance,beginner,day4,core,plank,5,10-12
+strength,beginner,day4,arms,hammer curl,5,12-15
+muscle_gain,beginner,day4,full_body,burpees,5,10-12
+muscle_gain,intermediate,day5,full_body,jump squats,5,10-12
+muscle_gain,advanced,day3,arms,tricep dips,5,8-10
+strength,beginner,day4,legs,lunges,5,10-12
+endurance,advanced,day4,chest,push ups,5,15-20
+strength,beginner,day2,arms,bicep curl,4,12-15
+strength,beginner,day3,chest,bench press,3,12-15
+endurance,intermediate,day1,legs,lunges,5,12-15
+strength,beginner,day3,shoulders,front raise,3,10-12
+muscle_gain,beginner,day5,full_body,kettlebell swing,5,8-10
+muscle_gain,advanced,day3,chest,push ups,4,15-20
+strength,advanced,day5,arms,bicep curl,5,8-10
+weight_loss,advanced,day4,legs,squat,4,15-20
+endurance,beginner,day4,chest,bench press,3,12-15
+weight_loss,intermediate,day3,legs,leg press,4,15-20
+strength,advanced,day4,shoulders,overhead press,5,8-10
+endurance,advanced,day1,shoulders,lateral raise,4,15-20
+strength,intermediate,day1,back,seated cable row,3,15-20
+endurance,intermediate,day5,shoulders,front raise,4,6-8
+muscle_gain,beginner,day5,back,barbell row,3,8-10
+muscle_gain,intermediate,day5,legs,leg press,4,6-8
+weight_loss,intermediate,day4,legs,squat,4,8-10
+weight_loss,beginner,day2,arms,bicep curl,3,15-20
+weight_loss,beginner,day4,back,pull ups,3,8-10
+weight_loss,advanced,day4,chest,incline dumbbell press,4,12-15
+muscle_gain,intermediate,day1,core,russian twist,5,8-10
+strength,advanced,day3,legs,romanian deadlift,5,15-20
+endurance,beginner,day2,core,sit ups,5,6-8
+muscle_gain,beginner,day1,legs,squat,3,6-8
+endurance,intermediate,day2,legs,leg press,5,8-10
+weight_loss,beginner,day3,back,seated cable row,5,6-8
+muscle_gain,beginner,day4,arms,bicep curl,3,8-10
+muscle_gain,intermediate,day4,back,lat pulldown,3,8-10
+weight_loss,intermediate,day2,chest,incline dumbbell press,5,10-12
+muscle_gain,intermediate,day4,core,leg raises,3,12-15
+muscle_gain,beginner,day2,shoulders,arnold press,3,8-10
+muscle_gain,advanced,day1,shoulders,arnold press,5,10-12
+muscle_gain,beginner,day5,shoulders,arnold press,4,10-12
+muscle_gain,advanced,day3,core,leg raises,4,12-15
+muscle_gain,beginner,day4,back,seated cable row,4,15-20
+strength,beginner,day5,core,russian twist,5,6-8
+strength,advanced,day5,chest,chest fly,4,12-15
+strength,intermediate,day4,arms,hammer curl,4,10-12
+weight_loss,intermediate,day5,core,sit ups,5,10-12
+endurance,advanced,day3,back,barbell row,5,6-8
+endurance,beginner,day2,chest,bench press,5,10-12
+weight_loss,beginner,day3,shoulders,arnold press,5,8-10
+endurance,advanced,day2,full_body,mountain climbers,5,15-20
+strength,advanced,day3,legs,lunges,5,15-20
+strength,beginner,day2,shoulders,overhead press,5,15-20
+muscle_gain,beginner,day3,full_body,burpees,5,15-20
+endurance,advanced,day1,full_body,kettlebell swing,3,12-15
+muscle_gain,beginner,day5,shoulders,front raise,3,6-8
+weight_loss,advanced,day4,back,lat pulldown,3,10-12
+strength,intermediate,day3,chest,push ups,4,6-8
+endurance,beginner,day1,core,russian twist,5,10-12
+strength,intermediate,day2,shoulders,front raise,4,8-10
+weight_loss,advanced,day1,arms,tricep pushdown,3,15-20
+muscle_gain,intermediate,day3,back,barbell row,3,10-12
+strength,advanced,day4,shoulders,lateral raise,5,15-20
+weight_loss,advanced,day2,arms,bicep curl,5,10-12
+weight_loss,beginner,day4,core,sit ups,5,12-15
+strength,beginner,day3,core,sit ups,5,15-20
+endurance,advanced,day2,full_body,jump squats,4,6-8
+weight_loss,intermediate,day4,chest,incline dumbbell press,5,6-8
+weight_loss,advanced,day2,arms,tricep pushdown,5,6-8
+muscle_gain,beginner,day1,shoulders,arnold press,5,8-10
+muscle_gain,beginner,day4,core,russian twist,5,10-12
+weight_loss,beginner,day4,chest,chest fly,3,10-12
+muscle_gain,beginner,day5,shoulders,arnold press,3,15-20
+weight_loss,intermediate,day3,chest,incline dumbbell press,3,10-12
+endurance,advanced,day5,shoulders,overhead press,5,8-10
+muscle_gain,intermediate,day4,chest,push ups,3,8-10
+weight_loss,advanced,day4,shoulders,lateral raise,3,6-8
+strength,beginner,day4,arms,tricep pushdown,5,10-12
+muscle_gain,beginner,day5,full_body,burpees,4,15-20
+strength,intermediate,day3,core,leg raises,3,6-8
+strength,intermediate,day3,core,russian twist,5,10-12
+muscle_gain,intermediate,day4,arms,bicep curl,3,15-20
+strength,intermediate,day4,full_body,jump squats,5,8-10
+strength,advanced,day2,chest,bench press,5,10-12
+endurance,advanced,day2,back,barbell row,3,8-10
+muscle_gain,advanced,day4,core,sit ups,4,8-10
+weight_loss,intermediate,day1,core,russian twist,4,6-8
+weight_loss,advanced,day2,back,barbell row,3,6-8
+endurance,beginner,day1,full_body,jump squats,3,15-20
+muscle_gain,beginner,day4,full_body,mountain climbers,3,12-15
+endurance,intermediate,day1,arms,tricep dips,3,6-8
+strength,advanced,day5,legs,squat,3,15-20
+endurance,intermediate,day3,legs,leg press,3,8-10
+muscle_gain,beginner,day5,chest,incline dumbbell press,4,12-15
+endurance,advanced,day1,legs,lunges,4,15-20
+muscle_gain,advanced,day1,arms,tricep pushdown,5,8-10
+muscle_gain,advanced,day2,chest,incline dumbbell press,4,8-10
+endurance,beginner,day1,chest,incline dumbbell press,5,10-12
+muscle_gain,advanced,day5,core,sit ups,3,15-20
+muscle_gain,advanced,day1,arms,bicep curl,4,6-8
+strength,intermediate,day1,full_body,mountain climbers,3,15-20
+weight_loss,intermediate,day3,shoulders,arnold press,4,12-15
+endurance,advanced,day1,core,sit ups,5,15-20
+muscle_gain,intermediate,day1,chest,bench press,5,12-15
+strength,beginner,day2,chest,chest fly,3,12-15
+muscle_gain,intermediate,day4,full_body,jump squats,4,10-12
+muscle_gain,intermediate,day4,arms,tricep dips,4,8-10
+weight_loss,advanced,day5,full_body,burpees,5,10-12
+endurance,beginner,day3,arms,bicep curl,5,6-8
+muscle_gain,intermediate,day5,arms,hammer curl,3,12-15
+weight_loss,intermediate,day3,core,leg raises,5,12-15
+muscle_gain,beginner,day1,full_body,jump squats,3,6-8
+strength,beginner,day1,chest,push ups,5,15-20
+weight_loss,advanced,day4,chest,chest fly,5,8-10
+weight_loss,advanced,day3,core,russian twist,3,6-8
+muscle_gain,intermediate,day4,back,pull ups,4,10-12
+muscle_gain,beginner,day1,arms,hammer curl,3,8-10
+weight_loss,intermediate,day1,back,barbell row,3,15-20
+muscle_gain,beginner,day1,chest,push ups,5,10-12
+strength,beginner,day1,shoulders,arnold press,3,6-8
+strength,advanced,day4,back,barbell row,3,6-8
+strength,beginner,day1,chest,bench press,3,10-12
+muscle_gain,advanced,day1,full_body,jump squats,3,8-10
+weight_loss,beginner,day2,chest,incline dumbbell press,4,6-8
+weight_loss,advanced,day2,back,pull ups,5,6-8
+endurance,intermediate,day3,chest,bench press,4,10-12
+weight_loss,advanced,day1,full_body,kettlebell swing,4,8-10
+weight_loss,advanced,day2,full_body,jump squats,5,15-20
+endurance,advanced,day1,arms,tricep dips,3,8-10
+strength,intermediate,day2,chest,chest fly,5,6-8
+weight_loss,beginner,day1,back,lat pulldown,3,6-8
+muscle_gain,advanced,day2,core,russian twist,3,12-15
+endurance,beginner,day3,arms,tricep dips,4,10-12
+weight_loss,intermediate,day4,arms,hammer curl,5,15-20
+muscle_gain,intermediate,day1,legs,leg press,4,15-20
+endurance,beginner,day4,full_body,kettlebell swing,3,10-12
+endurance,intermediate,day4,shoulders,front raise,5,8-10
+weight_loss,advanced,day2,chest,chest fly,3,15-20
+weight_loss,beginner,day1,core,sit ups,3,6-8
+strength,intermediate,day2,full_body,jump squats,5,8-10
+endurance,beginner,day3,chest,bench press,4,10-12
+weight_loss,advanced,day5,shoulders,overhead press,5,10-12
+strength,intermediate,day4,shoulders,arnold press,5,8-10
+muscle_gain,advanced,day5,arms,hammer curl,3,12-15
+muscle_gain,advanced,day5,arms,tricep dips,3,8-10
+endurance,advanced,day3,core,leg raises,5,8-10
+strength,beginner,day2,shoulders,overhead press,3,15-20
+strength,beginner,day3,arms,hammer curl,3,15-20
+endurance,beginner,day3,core,russian twist,5,8-10
+strength,advanced,day4,arms,tricep dips,5,8-10
+endurance,advanced,day1,core,leg raises,4,12-15
+strength,intermediate,day2,core,plank,3,15-20
+muscle_gain,intermediate,day1,shoulders,arnold press,4,10-12
+muscle_gain,beginner,day5,core,plank,3,12-15
+strength,beginner,day1,chest,push ups,5,10-12
+strength,beginner,day1,arms,hammer curl,4,6-8
+strength,advanced,day5,chest,push ups,3,6-8
+weight_loss,advanced,day5,arms,tricep pushdown,4,10-12
+weight_loss,advanced,day3,core,sit ups,4,10-12
+muscle_gain,intermediate,day5,shoulders,lateral raise,5,15-20
+strength,beginner,day5,arms,tricep pushdown,5,6-8
+strength,advanced,day3,back,lat pulldown,4,8-10
+muscle_gain,intermediate,day5,core,leg raises,5,10-12
+endurance,beginner,day5,shoulders,arnold press,4,15-20
+muscle_gain,advanced,day2,shoulders,arnold press,5,8-10
+strength,beginner,day4,full_body,burpees,3,8-10
+weight_loss,intermediate,day1,core,sit ups,5,10-12
+weight_loss,advanced,day4,chest,bench press,3,8-10
+muscle_gain,advanced,day5,full_body,kettlebell swing,3,10-12
+endurance,intermediate,day4,core,sit ups,3,8-10
+muscle_gain,advanced,day4,core,plank,3,10-12
+muscle_gain,beginner,day1,core,russian twist,4,15-20
+strength,advanced,day2,full_body,burpees,5,6-8
+endurance,advanced,day4,core,russian twist,5,12-15
+muscle_gain,beginner,day5,full_body,burpees,5,12-15
+weight_loss,beginner,day1,full_body,kettlebell swing,3,8-10
+weight_loss,beginner,day1,full_body,burpees,3,10-12
+weight_loss,intermediate,day5,full_body,jump squats,4,15-20
+endurance,advanced,day1,legs,squat,4,8-10
+strength,beginner,day1,core,leg raises,5,10-12
+weight_loss,intermediate,day3,full_body,kettlebell swing,4,6-8
+strength,advanced,day1,legs,leg press,3,10-12
+strength,advanced,day2,back,lat pulldown,4,8-10
+strength,intermediate,day2,full_body,mountain climbers,5,15-20
+endurance,beginner,day1,legs,leg press,4,12-15
+muscle_gain,intermediate,day1,full_body,kettlebell swing,3,8-10
+muscle_gain,intermediate,day1,full_body,jump squats,4,6-8
+weight_loss,intermediate,day5,arms,hammer curl,3,6-8
+muscle_gain,advanced,day1,core,russian twist,4,15-20
+weight_loss,intermediate,day3,shoulders,front raise,3,15-20
+endurance,intermediate,day5,back,seated cable row,3,12-15
+muscle_gain,advanced,day3,shoulders,overhead press,3,12-15
+weight_loss,beginner,day1,legs,leg press,4,8-10
+muscle_gain,advanced,day5,full_body,jump squats,3,10-12
+weight_loss,intermediate,day1,chest,chest fly,3,12-15
+weight_loss,intermediate,day4,shoulders,arnold press,4,12-15
+weight_loss,beginner,day4,legs,romanian deadlift,3,15-20
+weight_loss,advanced,day3,back,seated cable row,5,6-8
+strength,intermediate,day4,full_body,burpees,4,15-20
+muscle_gain,intermediate,day3,legs,leg press,4,6-8
+muscle_gain,intermediate,day3,chest,push ups,5,6-8
+endurance,beginner,day2,full_body,kettlebell swing,4,10-12
+strength,intermediate,day3,core,plank,3,15-20
+endurance,intermediate,day1,arms,hammer curl,5,15-20
+muscle_gain,intermediate,day3,full_body,kettlebell swing,4,6-8
+weight_loss,intermediate,day4,arms,tricep dips,4,8-10
+weight_loss,advanced,day3,full_body,jump squats,3,15-20
+strength,advanced,day4,back,lat pulldown,5,8-10
+weight_loss,intermediate,day3,shoulders,front raise,3,8-10
+endurance,beginner,day3,arms,bicep curl,4,8-10
+strength,beginner,day5,core,leg raises,3,6-8
+strength,beginner,day2,arms,bicep curl,4,10-12
+strength,intermediate,day1,back,lat pulldown,4,10-12
+weight_loss,beginner,day5,back,barbell row,4,15-20
+endurance,intermediate,day4,legs,squat,5,10-12
+endurance,advanced,day2,shoulders,front raise,5,10-12
+weight_loss,beginner,day2,full_body,kettlebell swing,3,6-8
+endurance,intermediate,day2,full_body,jump squats,3,10-12
+weight_loss,intermediate,day3,full_body,kettlebell swing,5,15-20
+endurance,advanced,day3,back,lat pulldown,5,10-12
+weight_loss,beginner,day5,chest,chest fly,5,8-10
+muscle_gain,intermediate,day3,legs,leg press,3,15-20
+strength,intermediate,day4,legs,squat,5,10-12
+strength,intermediate,day3,core,plank,3,15-20
+strength,advanced,day4,chest,push ups,3,8-10
+muscle_gain,advanced,day5,full_body,mountain climbers,4,12-15
+strength,advanced,day2,arms,tricep pushdown,3,6-8
+muscle_gain,intermediate,day2,shoulders,overhead press,4,8-10
+endurance,intermediate,day3,full_body,kettlebell swing,4,6-8
+endurance,beginner,day4,back,pull ups,4,12-15
+endurance,beginner,day4,full_body,burpees,4,6-8
+endurance,intermediate,day5,arms,tricep pushdown,5,15-20
+endurance,advanced,day3,chest,chest fly,3,15-20
+muscle_gain,beginner,day3,arms,bicep curl,3,8-10
+strength,intermediate,day1,arms,tricep pushdown,4,6-8
+strength,advanced,day5,full_body,burpees,5,6-8
+weight_loss,advanced,day1,arms,tricep pushdown,5,10-12
+muscle_gain,intermediate,day5,full_body,burpees,4,12-15
+strength,advanced,day2,arms,tricep pushdown,5,8-10
+muscle_gain,advanced,day1,legs,leg press,5,10-12
+endurance,beginner,day4,full_body,kettlebell swing,5,12-15
+muscle_gain,intermediate,day5,shoulders,overhead press,4,15-20
+muscle_gain,intermediate,day1,chest,incline dumbbell press,4,8-10
+muscle_gain,beginner,day5,back,barbell row,3,10-12
+muscle_gain,advanced,day3,back,seated cable row,4,10-12
+endurance,advanced,day2,arms,hammer curl,3,6-8
+endurance,beginner,day4,arms,hammer curl,5,12-15
+weight_loss,advanced,day2,shoulders,front raise,5,6-8
+muscle_gain,beginner,day4,chest,push ups,3,10-12
+strength,advanced,day5,arms,tricep dips,5,15-20
+strength,advanced,day1,chest,push ups,5,15-20
+weight_loss,advanced,day2,arms,bicep curl,5,12-15
+strength,beginner,day2,full_body,jump squats,3,10-12
+endurance,advanced,day5,legs,romanian deadlift,5,10-12
+endurance,intermediate,day1,full_body,mountain climbers,3,15-20
+weight_loss,beginner,day2,chest,incline dumbbell press,3,10-12
+strength,advanced,day5,chest,chest fly,5,12-15
+strength,beginner,day1,shoulders,lateral raise,5,10-12
+strength,beginner,day3,arms,bicep curl,5,12-15
+weight_loss,intermediate,day4,full_body,mountain climbers,5,15-20
+muscle_gain,beginner,day5,chest,bench press,3,15-20
+strength,advanced,day5,arms,hammer curl,4,8-10
+weight_loss,beginner,day3,back,seated cable row,5,6-8
+muscle_gain,advanced,day5,chest,bench press,4,10-12
+weight_loss,advanced,day1,full_body,kettlebell swing,5,12-15
+strength,intermediate,day5,legs,romanian deadlift,3,8-10
+strength,beginner,day1,back,barbell row,5,15-20
+strength,intermediate,day4,arms,tricep pushdown,3,6-8
+endurance,beginner,day4,chest,bench press,5,15-20
+strength,advanced,day4,shoulders,lateral raise,5,8-10
+muscle_gain,advanced,day2,full_body,mountain climbers,5,10-12
+weight_loss,beginner,day4,core,sit ups,4,10-12
+strength,advanced,day5,shoulders,arnold press,5,12-15
+weight_loss,beginner,day1,back,pull ups,4,15-20
+muscle_gain,intermediate,day2,full_body,mountain climbers,4,12-15
+weight_loss,intermediate,day2,arms,tricep pushdown,3,6-8
+muscle_gain,beginner,day5,back,seated cable row,5,8-10
+endurance,intermediate,day3,full_body,jump squats,4,10-12
+strength,beginner,day4,core,sit ups,3,8-10
+muscle_gain,intermediate,day4,chest,bench press,4,8-10
+muscle_gain,intermediate,day5,legs,romanian deadlift,3,15-20
+muscle_gain,advanced,day2,core,russian twist,5,8-10
+strength,beginner,day4,legs,lunges,5,15-20
+weight_loss,intermediate,day1,chest,push ups,4,10-12
+endurance,intermediate,day1,back,pull ups,4,8-10
+weight_loss,intermediate,day4,back,pull ups,5,10-12
+endurance,advanced,day4,core,plank,3,10-12
+weight_loss,advanced,day3,shoulders,overhead press,5,6-8
+endurance,intermediate,day5,core,sit ups,4,12-15
+weight_loss,advanced,day2,back,seated cable row,5,6-8
+weight_loss,advanced,day1,arms,tricep pushdown,5,10-12
+weight_loss,beginner,day2,shoulders,overhead press,3,12-15
+muscle_gain,beginner,day1,core,leg raises,3,15-20
+strength,intermediate,day5,full_body,kettlebell swing,5,12-15
+weight_loss,advanced,day3,shoulders,overhead press,4,6-8
+muscle_gain,advanced,day1,full_body,mountain climbers,5,8-10
+weight_loss,intermediate,day3,shoulders,front raise,4,15-20
+strength,intermediate,day3,shoulders,front raise,3,6-8
+muscle_gain,beginner,day1,full_body,kettlebell swing,4,8-10
+muscle_gain,intermediate,day3,legs,squat,5,6-8
+strength,beginner,day5,arms,tricep pushdown,4,15-20
+weight_loss,advanced,day3,back,lat pulldown,3,15-20
+weight_loss,intermediate,day2,shoulders,front raise,3,15-20
+muscle_gain,advanced,day2,shoulders,lateral raise,5,10-12
+strength,intermediate,day1,arms,bicep curl,3,8-10
+muscle_gain,beginner,day2,legs,squat,4,10-12
+muscle_gain,beginner,day2,arms,hammer curl,4,8-10
+endurance,advanced,day3,full_body,kettlebell swing,4,12-15
+muscle_gain,advanced,day4,arms,hammer curl,5,6-8
+muscle_gain,beginner,day3,core,leg raises,4,8-10
+muscle_gain,beginner,day5,shoulders,arnold press,3,6-8
+muscle_gain,beginner,day2,core,leg raises,3,8-10
+endurance,intermediate,day4,legs,squat,5,6-8
+endurance,beginner,day1,full_body,jump squats,5,8-10
+endurance,beginner,day2,core,plank,3,12-15
+endurance,advanced,day2,chest,bench press,5,10-12
+weight_loss,intermediate,day3,chest,incline dumbbell press,4,15-20
+strength,beginner,day4,shoulders,front raise,3,15-20
+muscle_gain,intermediate,day5,back,barbell row,3,6-8
+strength,advanced,day2,full_body,kettlebell swing,3,10-12
+endurance,intermediate,day2,arms,bicep curl,5,15-20
+strength,advanced,day2,full_body,kettlebell swing,3,6-8
+weight_loss,intermediate,day4,core,sit ups,4,10-12
+strength,beginner,day1,full_body,mountain climbers,3,12-15
+strength,advanced,day2,arms,tricep pushdown,3,8-10
+muscle_gain,advanced,day4,back,pull ups,4,12-15
+endurance,beginner,day5,chest,incline dumbbell press,3,12-15
+endurance,beginner,day4,legs,lunges,3,12-15
+weight_loss,intermediate,day2,chest,push ups,5,12-15
+endurance,beginner,day3,shoulders,lateral raise,4,12-15
+strength,intermediate,day3,core,russian twist,5,12-15
+muscle_gain,advanced,day2,full_body,jump squats,4,6-8
+muscle_gain,advanced,day2,chest,bench press,4,6-8
+weight_loss,advanced,day5,arms,bicep curl,3,8-10
+muscle_gain,intermediate,day3,arms,bicep curl,4,8-10
+strength,beginner,day3,full_body,kettlebell swing,4,8-10
+strength,intermediate,day2,core,leg raises,3,10-12
+muscle_gain,advanced,day5,shoulders,arnold press,5,8-10
+strength,intermediate,day1,shoulders,front raise,4,8-10
+weight_loss,intermediate,day3,legs,lunges,3,15-20
+muscle_gain,intermediate,day3,shoulders,lateral raise,5,8-10
+endurance,intermediate,day3,chest,bench press,5,6-8
+muscle_gain,advanced,day1,chest,incline dumbbell press,4,10-12
+muscle_gain,advanced,day5,full_body,jump squats,4,15-20
+endurance,beginner,day5,back,lat pulldown,3,12-15
+strength,beginner,day4,chest,incline dumbbell press,5,6-8
+endurance,advanced,day3,back,pull ups,3,15-20
+strength,advanced,day5,legs,lunges,4,10-12
+endurance,advanced,day5,chest,push ups,4,15-20
+endurance,advanced,day2,core,plank,5,6-8
+strength,intermediate,day2,shoulders,arnold press,3,15-20
+endurance,beginner,day3,shoulders,overhead press,5,10-12
+endurance,intermediate,day5,shoulders,front raise,3,12-15
+weight_loss,beginner,day5,full_body,kettlebell swing,3,12-15
+muscle_gain,intermediate,day5,legs,squat,3,12-15
+muscle_gain,advanced,day2,core,russian twist,5,15-20
+endurance,beginner,day2,back,lat pulldown,5,6-8
+strength,beginner,day1,core,leg raises,5,10-12
+weight_loss,advanced,day3,legs,leg press,4,10-12
+endurance,advanced,day5,chest,incline dumbbell press,4,12-15
+weight_loss,beginner,day3,legs,romanian deadlift,5,10-12
+strength,intermediate,day1,legs,leg press,3,6-8
+muscle_gain,advanced,day1,chest,incline dumbbell press,5,6-8
+weight_loss,advanced,day4,core,plank,4,12-15
+weight_loss,beginner,day2,chest,chest fly,3,10-12
+endurance,beginner,day5,legs,romanian deadlift,5,8-10
+muscle_gain,intermediate,day2,chest,incline dumbbell press,3,6-8
+strength,beginner,day5,arms,tricep dips,5,10-12
+endurance,intermediate,day5,shoulders,arnold press,5,8-10
+strength,beginner,day4,core,sit ups,4,6-8
+strength,intermediate,day4,arms,tricep dips,4,10-12
+weight_loss,advanced,day2,arms,bicep curl,4,6-8
+weight_loss,beginner,day1,legs,romanian deadlift,3,15-20
+strength,beginner,day4,chest,bench press,3,10-12
+endurance,advanced,day1,arms,tricep dips,4,8-10
+weight_loss,intermediate,day5,back,barbell row,3,8-10
+endurance,advanced,day5,back,barbell row,4,8-10
+strength,beginner,day5,chest,incline dumbbell press,4,6-8
+endurance,advanced,day4,chest,bench press,5,12-15
+muscle_gain,beginner,day3,arms,tricep pushdown,5,12-15
+muscle_gain,advanced,day1,back,pull ups,4,8-10
+strength,beginner,day3,arms,hammer curl,3,8-10
+strength,advanced,day5,full_body,kettlebell swing,5,6-8
+endurance,beginner,day5,back,seated cable row,5,12-15
+endurance,intermediate,day4,full_body,mountain climbers,5,15-20
+muscle_gain,advanced,day4,shoulders,lateral raise,5,8-10
+muscle_gain,intermediate,day3,back,barbell row,4,8-10
+weight_loss,advanced,day2,full_body,kettlebell swing,3,6-8
+strength,advanced,day2,back,pull ups,3,12-15
+weight_loss,intermediate,day3,back,pull ups,3,8-10
+muscle_gain,intermediate,day2,arms,tricep pushdown,5,10-12
+weight_loss,beginner,day5,core,plank,4,6-8
+endurance,beginner,day4,full_body,burpees,4,8-10
+strength,advanced,day1,full_body,kettlebell swing,3,6-8
+strength,beginner,day3,legs,squat,5,10-12
+strength,intermediate,day5,back,barbell row,5,15-20
+strength,advanced,day2,core,plank,4,12-15
+weight_loss,beginner,day4,chest,incline dumbbell press,4,12-15
+weight_loss,intermediate,day1,back,seated cable row,5,10-12
+strength,advanced,day5,full_body,mountain climbers,3,15-20
+weight_loss,advanced,day1,legs,leg press,4,12-15
+strength,advanced,day2,shoulders,front raise,3,8-10
+weight_loss,advanced,day5,full_body,kettlebell swing,3,10-12
+muscle_gain,advanced,day1,arms,hammer curl,4,8-10
+strength,advanced,day1,arms,bicep curl,4,15-20
+muscle_gain,advanced,day2,legs,romanian deadlift,3,12-15
+strength,advanced,day5,full_body,kettlebell swing,4,15-20
+endurance,beginner,day1,arms,bicep curl,3,15-20
+weight_loss,advanced,day3,arms,hammer curl,3,8-10
+weight_loss,advanced,day4,shoulders,lateral raise,4,10-12
+weight_loss,beginner,day3,arms,bicep curl,5,12-15
+weight_loss,intermediate,day5,chest,chest fly,3,8-10
+endurance,beginner,day1,chest,push ups,5,6-8
+weight_loss,intermediate,day5,core,leg raises,5,10-12
+muscle_gain,beginner,day2,arms,hammer curl,4,15-20
+endurance,intermediate,day1,full_body,kettlebell swing,5,15-20
+endurance,advanced,day2,shoulders,overhead press,3,15-20
+weight_loss,advanced,day2,legs,romanian deadlift,3,15-20
+strength,advanced,day1,back,seated cable row,3,15-20
+muscle_gain,beginner,day2,full_body,jump squats,5,10-12
+weight_loss,beginner,day5,back,pull ups,5,6-8
+weight_loss,advanced,day4,arms,tricep dips,4,12-15
+endurance,advanced,day4,arms,tricep pushdown,5,6-8
+weight_loss,intermediate,day2,core,plank,4,8-10
+endurance,beginner,day2,legs,lunges,4,8-10
+weight_loss,advanced,day4,legs,romanian deadlift,5,6-8
+endurance,intermediate,day2,legs,squat,4,8-10
+endurance,beginner,day2,core,plank,4,15-20
+muscle_gain,advanced,day2,legs,romanian deadlift,3,10-12
+strength,advanced,day5,back,seated cable row,3,8-10
+endurance,beginner,day1,arms,tricep dips,3,15-20
+strength,advanced,day5,core,sit ups,4,12-15
+strength,advanced,day2,back,seated cable row,5,15-20
+strength,beginner,day3,arms,tricep pushdown,4,12-15
+muscle_gain,advanced,day1,core,sit ups,4,6-8
+muscle_gain,intermediate,day5,arms,hammer curl,3,8-10
+weight_loss,intermediate,day1,chest,push ups,3,15-20
+endurance,advanced,day3,shoulders,overhead press,4,15-20
+muscle_gain,intermediate,day4,back,barbell row,3,8-10
+weight_loss,intermediate,day2,arms,tricep dips,4,12-15
+strength,intermediate,day1,back,pull ups,4,10-12
+endurance,intermediate,day5,arms,bicep curl,3,12-15
+weight_loss,intermediate,day1,full_body,jump squats,5,8-10
+muscle_gain,beginner,day1,shoulders,front raise,4,15-20
+muscle_gain,beginner,day5,arms,tricep dips,4,15-20
+endurance,intermediate,day3,arms,tricep dips,4,8-10
+weight_loss,advanced,day4,full_body,kettlebell swing,4,15-20
+muscle_gain,intermediate,day2,legs,leg press,5,6-8
+muscle_gain,intermediate,day1,core,leg raises,5,10-12
+muscle_gain,beginner,day1,shoulders,overhead press,3,6-8
+strength,intermediate,day4,full_body,burpees,3,10-12
+strength,beginner,day3,shoulders,lateral raise,5,12-15
+strength,advanced,day4,back,pull ups,5,8-10
+weight_loss,intermediate,day2,arms,tricep pushdown,3,8-10
+weight_loss,intermediate,day3,shoulders,overhead press,5,12-15
+strength,beginner,day5,full_body,mountain climbers,5,12-15
+weight_loss,advanced,day4,back,seated cable row,5,12-15
+muscle_gain,intermediate,day5,chest,chest fly,3,12-15
+weight_loss,beginner,day4,full_body,mountain climbers,4,6-8
+weight_loss,intermediate,day2,shoulders,arnold press,5,10-12
+weight_loss,intermediate,day4,core,leg raises,3,10-12
+endurance,advanced,day4,shoulders,arnold press,5,12-15
+muscle_gain,beginner,day2,back,barbell row,3,6-8
+endurance,beginner,day5,back,barbell row,5,10-12
+strength,intermediate,day5,core,plank,4,6-8
+endurance,beginner,day3,back,pull ups,3,6-8
+weight_loss,advanced,day2,shoulders,front raise,5,12-15
+muscle_gain,beginner,day4,shoulders,lateral raise,3,6-8
+endurance,advanced,day2,shoulders,overhead press,5,12-15
+endurance,intermediate,day4,core,plank,5,15-20
+strength,advanced,day4,arms,bicep curl,4,10-12
+muscle_gain,advanced,day3,full_body,jump squats,3,10-12
+endurance,beginner,day5,chest,bench press,5,6-8
+weight_loss,beginner,day1,legs,romanian deadlift,3,15-20
+endurance,intermediate,day5,full_body,mountain climbers,4,8-10
+weight_loss,beginner,day2,back,pull ups,4,10-12
+strength,intermediate,day5,arms,hammer curl,4,10-12
+weight_loss,beginner,day4,shoulders,overhead press,3,8-10
+weight_loss,beginner,day4,chest,bench press,3,10-12
+weight_loss,intermediate,day4,chest,incline dumbbell press,5,6-8
+endurance,intermediate,day4,chest,incline dumbbell press,4,8-10
+strength,intermediate,day3,full_body,mountain climbers,4,10-12
+weight_loss,beginner,day5,chest,incline dumbbell press,4,10-12
+weight_loss,beginner,day3,chest,push ups,5,6-8
+strength,intermediate,day1,back,lat pulldown,5,8-10
+strength,advanced,day4,core,plank,5,15-20
+muscle_gain,beginner,day4,full_body,kettlebell swing,5,12-15
+weight_loss,advanced,day5,full_body,burpees,3,6-8
+strength,beginner,day5,shoulders,arnold press,5,10-12
+endurance,advanced,day5,legs,squat,3,8-10
+muscle_gain,advanced,day4,full_body,mountain climbers,4,10-12
+muscle_gain,beginner,day4,back,seated cable row,3,8-10
+weight_loss,advanced,day3,arms,tricep pushdown,4,15-20
+endurance,advanced,day1,chest,incline dumbbell press,4,8-10
+strength,intermediate,day1,back,lat pulldown,3,6-8
+muscle_gain,intermediate,day1,arms,tricep dips,4,10-12
+muscle_gain,beginner,day5,back,barbell row,5,10-12
+muscle_gain,beginner,day5,arms,tricep dips,4,15-20
+muscle_gain,beginner,day1,back,lat pulldown,5,15-20
+strength,beginner,day3,arms,bicep curl,3,10-12
+weight_loss,beginner,day2,chest,push ups,5,6-8
+weight_loss,intermediate,day1,core,plank,3,12-15
+weight_loss,beginner,day5,core,sit ups,4,10-12
+muscle_gain,beginner,day5,legs,leg press,5,10-12
+strength,beginner,day2,shoulders,lateral raise,3,12-15
+weight_loss,intermediate,day3,legs,romanian deadlift,4,10-12
+muscle_gain,beginner,day4,core,plank,3,8-10
+muscle_gain,intermediate,day2,full_body,jump squats,5,8-10
+strength,beginner,day3,back,lat pulldown,3,12-15
+endurance,advanced,day5,full_body,mountain climbers,4,6-8
+strength,beginner,day2,shoulders,overhead press,4,10-12
+muscle_gain,intermediate,day4,full_body,mountain climbers,5,15-20
+endurance,intermediate,day5,core,russian twist,5,6-8
+endurance,intermediate,day5,back,seated cable row,5,15-20
+strength,beginner,day1,core,leg raises,4,15-20
+muscle_gain,advanced,day4,core,russian twist,3,15-20
+endurance,advanced,day5,chest,push ups,3,12-15
+strength,beginner,day2,core,plank,3,15-20
+weight_loss,beginner,day2,core,russian twist,5,12-15
+endurance,beginner,day5,full_body,burpees,4,15-20
+weight_loss,advanced,day4,back,lat pulldown,5,8-10
+strength,intermediate,day5,shoulders,front raise,3,6-8
+strength,beginner,day5,shoulders,lateral raise,4,6-8
+muscle_gain,beginner,day3,arms,bicep curl,5,8-10
+weight_loss,advanced,day3,legs,squat,3,12-15
+strength,intermediate,day4,legs,leg press,4,6-8
+endurance,advanced,day2,full_body,mountain climbers,5,12-15
+weight_loss,intermediate,day5,arms,tricep dips,4,6-8
+strength,advanced,day3,back,barbell row,3,6-8
+weight_loss,intermediate,day3,full_body,kettlebell swing,4,15-20
+strength,advanced,day3,chest,chest fly,5,15-20
+endurance,intermediate,day3,core,russian twist,5,12-15
+weight_loss,beginner,day1,back,lat pulldown,5,15-20
+muscle_gain,advanced,day5,back,lat pulldown,5,15-20
+strength,intermediate,day3,core,russian twist,5,8-10
+muscle_gain,beginner,day1,arms,bicep curl,3,15-20
+strength,intermediate,day3,core,leg raises,4,6-8
+muscle_gain,intermediate,day3,chest,incline dumbbell press,5,12-15
+weight_loss,advanced,day3,chest,bench press,4,12-15
+endurance,beginner,day4,shoulders,overhead press,4,12-15
+weight_loss,beginner,day2,chest,incline dumbbell press,4,6-8
+weight_loss,advanced,day3,core,plank,5,6-8
+muscle_gain,beginner,day4,chest,incline dumbbell press,5,8-10
+muscle_gain,advanced,day4,chest,chest fly,4,12-15
+weight_loss,beginner,day4,chest,incline dumbbell press,5,10-12
+strength,intermediate,day4,shoulders,lateral raise,5,8-10
+muscle_gain,beginner,day4,chest,incline dumbbell press,5,10-12
+muscle_gain,intermediate,day4,core,sit ups,3,12-15
+muscle_gain,advanced,day2,back,barbell row,3,6-8
+endurance,advanced,day5,shoulders,overhead press,3,12-15
+weight_loss,advanced,day4,chest,chest fly,4,8-10
+endurance,advanced,day5,legs,romanian deadlift,5,6-8
+weight_loss,advanced,day2,arms,bicep curl,3,12-15
+muscle_gain,advanced,day5,arms,hammer curl,4,8-10
+endurance,intermediate,day1,shoulders,front raise,3,15-20
+endurance,advanced,day2,arms,tricep dips,4,10-12
+weight_loss,intermediate,day3,shoulders,lateral raise,3,10-12
+endurance,intermediate,day1,shoulders,overhead press,5,6-8
+endurance,advanced,day1,back,barbell row,3,10-12
+muscle_gain,beginner,day3,full_body,jump squats,4,15-20
+weight_loss,advanced,day1,back,seated cable row,3,15-20
+muscle_gain,intermediate,day4,core,leg raises,4,6-8
+strength,beginner,day5,shoulders,front raise,4,15-20
+weight_loss,beginner,day5,core,sit ups,5,8-10
+weight_loss,advanced,day2,core,plank,5,15-20
+endurance,advanced,day2,full_body,jump squats,3,15-20
+weight_loss,advanced,day4,arms,tricep pushdown,4,6-8
+muscle_gain,beginner,day5,arms,tricep dips,5,10-12
+muscle_gain,intermediate,day4,chest,incline dumbbell press,4,6-8
+muscle_gain,beginner,day3,shoulders,lateral raise,4,15-20
+endurance,beginner,day1,legs,squat,5,12-15
+weight_loss,intermediate,day5,chest,incline dumbbell press,5,15-20
+endurance,beginner,day4,core,sit ups,4,6-8
+muscle_gain,advanced,day5,chest,push ups,5,15-20
+weight_loss,beginner,day2,legs,squat,3,6-8
+weight_loss,advanced,day5,shoulders,overhead press,4,6-8
+endurance,intermediate,day5,full_body,kettlebell swing,4,8-10
+muscle_gain,advanced,day2,shoulders,lateral raise,4,15-20
+endurance,intermediate,day2,chest,push ups,4,15-20
+endurance,intermediate,day2,arms,tricep dips,3,12-15
+strength,advanced,day2,core,russian twist,3,12-15
+muscle_gain,advanced,day3,shoulders,overhead press,4,15-20
+weight_loss,advanced,day4,shoulders,arnold press,3,15-20
+muscle_gain,beginner,day2,arms,bicep curl,4,15-20
+weight_loss,beginner,day4,full_body,kettlebell swing,4,6-8
+endurance,intermediate,day4,shoulders,front raise,4,6-8
+endurance,intermediate,day3,legs,leg press,4,8-10
+muscle_gain,advanced,day2,chest,bench press,3,10-12

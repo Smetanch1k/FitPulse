@@ -1,0 +1,1157 @@
+<!DOCTYPE html>
+<html lang="kk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Басқару панелі - AI Фитнес Тренер</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        :root {
+            --primary: #667eea;
+            --primary-dark: #5a67d8;
+            --accent: #764ba2;
+            --success: #38b2ac;
+            --success-light: #c6f6d5;
+            --bg: #0f0f1a;
+            --bg-card: #1a1a2e;
+            --bg-card-light: #232342;
+            --text: #e2e8f0;
+            --text-muted: #a0aec0;
+            --border: rgba(255, 255, 255, 0.06);
+            --glow: rgba(102, 126, 234, 0.3);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            min-height: 100vh;
+            padding-bottom: 80px;
+        }
+
+        /* ===== NAVBAR ===== */
+        .navbar-custom {
+            background: rgba(15, 15, 26, 0.95);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid var(--border);
+            padding: 12px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .navbar-custom .navbar-brand {
+            font-weight: 800;
+            font-size: 1.3rem;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .navbar-custom .nav-link {
+            color: var(--text-muted) !important;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .navbar-custom .nav-link:hover {
+            color: var(--text) !important;
+        }
+
+        /* ===== MOTIVATION BANNER ===== */
+        .motivation-banner {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
+            border-radius: 16px;
+            padding: 24px 32px;
+            margin-bottom: 28px;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 8px 32px rgba(102, 126, 234, 0.3);
+        }
+
+        .motivation-banner::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 300px;
+            height: 300px;
+            background: rgba(255, 255, 255, 0.08);
+            border-radius: 50%;
+        }
+
+        .motivation-banner h5 {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            opacity: 0.8;
+            margin-bottom: 8px;
+        }
+
+        .motivation-banner .motivation-text {
+            font-size: 1.15rem;
+            font-weight: 600;
+            line-height: 1.6;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* ===== CARDS ===== */
+        .stat-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 24px;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+            height: 100%;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
+            border-color: rgba(102, 126, 234, 0.3);
+        }
+
+        .stat-icon {
+            font-size: 2rem;
+            margin-bottom: 12px;
+        }
+
+        .stat-label {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--text-muted);
+            margin-bottom: 4px;
+        }
+
+        .stat-value {
+            font-size: 1.8rem;
+            font-weight: 800;
+        }
+
+        .progress-section,
+        .sidebar-card,
+        .chart-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 24px;
+            margin-bottom: 24px;
+        }
+
+        /* ===== PROGRESS BAR ===== */
+        .progress-stats {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+        }
+
+        .progress-stats .percentage {
+            font-size: 1.5rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, var(--primary), var(--success));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .progress-bar-container {
+            background: var(--bg);
+            border-radius: 12px;
+            height: 16px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .progress-bar-fill {
+            height: 100%;
+            border-radius: 12px;
+            background: linear-gradient(90deg, var(--primary), var(--success));
+            transition: width 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .progress-complete {
+            text-align: center;
+            padding: 20px;
+            display: none;
+        }
+
+        .progress-complete.active {
+            display: block;
+            animation: bounce 1s infinite;
+        }
+
+        @keyframes bounce {
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+        /* ===== TASKS ===== */
+        .task-item {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-left: 4px solid var(--primary);
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 12px;
+            transition: all 0.4s ease;
+        }
+
+        .task-item:hover {
+            border-color: rgba(102, 126, 234, 0.4);
+        }
+
+        .task-item.completed {
+            border-left-color: var(--success);
+            opacity: 0.65;
+            background: rgba(56, 178, 172, 0.05);
+        }
+
+        .task-item.completing {
+            animation: completeFlash 0.6s ease;
+        }
+
+        @keyframes completeFlash {
+            30% {
+                transform: scale(1.02);
+                background: rgba(56, 178, 172, 0.15);
+            }
+        }
+
+        .task-meta .badge-custom {
+            background: var(--bg-card-light);
+            border: 1px solid var(--border);
+            padding: 4px 10px;
+            border-radius: 8px;
+            font-size: 0.78rem;
+            color: var(--text-muted);
+            margin-right: 8px;
+            margin-bottom: 8px;
+            display: inline-block;
+        }
+
+        .btn-complete {
+            background: linear-gradient(135deg, var(--success), #2d9f93);
+            border: none;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 10px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            white-space: nowrap;
+        }
+
+        .btn-complete:hover {
+            transform: scale(1.05);
+            box-shadow: 0 4px 16px rgba(56, 178, 172, 0.4);
+        }
+
+        .badge-completed {
+            background: rgba(56, 178, 172, 0.2);
+            color: var(--success);
+            padding: 10px 20px;
+            border-radius: 10px;
+            font-weight: 600;
+        }
+
+        /* ===== WATER TRACKER ===== */
+        .water-container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .water-glasses {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .glass {
+            font-size: 1.5rem;
+            opacity: 0.3;
+            transition: all 0.3s;
+        }
+
+        .glass.filled {
+            opacity: 1;
+            transform: scale(1.1);
+            animation: fillUp 0.3s ease;
+        }
+
+        @keyframes fillUp {
+            0% {
+                transform: scale(0.8);
+            }
+
+            100% {
+                transform: scale(1.1);
+            }
+        }
+
+        .btn-water {
+            background: var(--bg-card-light);
+            border: 1px solid var(--border);
+            color: white;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            font-weight: bold;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.2s;
+        }
+
+        .btn-water:hover {
+            background: rgba(102, 126, 234, 0.3);
+            border-color: var(--primary);
+        }
+
+        /* ===== CHAT WIDGET ===== */
+        .chat-widget {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 1050;
+        }
+
+        .chat-button {
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            color: white;
+            cursor: pointer;
+            box-shadow: 0 8px 24px rgba(102, 126, 234, 0.5);
+            border: none;
+            transition: transform 0.3s;
+        }
+
+        .chat-button:hover {
+            transform: scale(1.1);
+        }
+
+        .chat-window {
+            position: absolute;
+            bottom: 75px;
+            right: 0;
+            width: 350px;
+            height: 450px;
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            box-shadow: 0 12px 48px rgba(0, 0, 0, 0.5);
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            transform-origin: bottom right;
+            transform: scale(0);
+            opacity: 0;
+            transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .chat-window.open {
+            transform: scale(1);
+            opacity: 1;
+        }
+
+        .chat-header {
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            padding: 15px 20px;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .chat-header h5 {
+            margin: 0;
+            font-weight: 700;
+            font-size: 1rem;
+        }
+
+        .close-chat {
+            cursor: pointer;
+            opacity: 0.8;
+            font-size: 1.2rem;
+        }
+
+        .close-chat:hover {
+            opacity: 1;
+        }
+
+        .chat-body {
+            flex: 1;
+            padding: 15px;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .chat-msg {
+            max-width: 85%;
+            padding: 10px 14px;
+            border-radius: 14px;
+            font-size: 0.9rem;
+            line-height: 1.4;
+        }
+
+        .chat-msg.bot {
+            background: var(--bg-card-light);
+            border-top-left-radius: 4px;
+            border: 1px solid var(--border);
+            align-self: flex-start;
+        }
+
+        .chat-msg.user {
+            background: var(--primary);
+            align-self: flex-end;
+            border-top-right-radius: 4px;
+        }
+
+        .chat-input-area {
+            padding: 15px;
+            border-top: 1px solid var(--border);
+            display: flex;
+            gap: 10px;
+            background: var(--bg);
+        }
+
+        .chat-input {
+            flex: 1;
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 10px 15px;
+            color: white;
+            outline: none;
+        }
+
+        .chat-input:focus {
+            border-color: var(--primary);
+        }
+
+        .btn-send {
+            background: var(--primary);
+            color: white;
+            border: none;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+        }
+
+        /* ===== TOAST NOTIFICATIONS ===== */
+        .toast-container {
+            position: fixed;
+            top: 80px;
+            right: 20px;
+            z-index: 1060;
+        }
+
+        .toast-custom {
+            background: rgba(26, 26, 46, 0.95);
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--primary);
+            border-radius: 12px;
+            padding: 16px 20px;
+            margin-bottom: 10px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            width: 320px;
+            transform: translateX(120%);
+            opacity: 0;
+            transition: all 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+        }
+
+        .toast-custom.show {
+            transform: translateX(0);
+            opacity: 1;
+        }
+
+        .toast-icon {
+            font-size: 1.5rem;
+        }
+
+        .toast-content p {
+            margin: 0;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        .form-control,
+        .form-select {
+            background: var(--bg) !important;
+            border: 1px solid var(--border) !important;
+            color: var(--text) !important;
+            border-radius: 10px !important;
+            padding: 10px 14px;
+        }
+
+        .form-select option {
+            background: var(--bg-card);
+            color: var(--text);
+        }
+
+        .btn-primary-custom {
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            border: none;
+            color: white;
+            padding: 12px;
+            border-radius: 10px;
+            font-weight: 600;
+            width: 100%;
+            cursor: pointer;
+        }
+
+        /* ===== LOADING OVERLAY ===== */
+        .plan-loading-overlay {
+            position: fixed;
+            top: 0; left: 0;
+            width: 100vw; height: 100vh;
+            background: rgba(15, 15, 26, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 9999;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.4s ease;
+        }
+        .plan-loading-overlay.active {
+            opacity: 1;
+            pointer-events: all;
+        }
+        .loader-spinner {
+            width: 60px; height: 60px;
+            border: 5px solid rgba(102, 126, 234, 0.2);
+            border-top-color: var(--primary);
+            border-radius: 50%;
+            animation: spin 1s infinite linear;
+            margin-bottom: 20px;
+        }
+        @keyframes spin { 100% { transform: rotate(360deg); } }
+
+        /* ===== MOBILE RESPONSIVE TWEAKS ===== */
+        @media (max-width: 768px) {
+            .chat-window {
+                width: 90vw;
+                right: 5vw;
+                height: 60vh;
+                bottom: 90px;
+            }
+            .stat-card {
+                padding: 15px;
+            }
+            .stat-value {
+                font-size: 1.4rem;
+            }
+            .motivation-banner {
+                padding: 20px;
+            }
+            .task-item > div {
+                flex-direction: column !important;
+                align-items: flex-start !important;
+            }
+            .btn-complete {
+                margin-top: 15px;
+                width: 100%;
+            }
+            .badge-completed {
+                margin-top: 15px;
+                display: block;
+                text-align: center;
+            }
+            h1 {
+                font-size: 1.5rem !important;
+            }
+            .navbar-brand {
+                font-size: 1.1rem !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-custom">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="/">
+                <img src="/static/logo.png" alt="FitPulse Logo" style="height: 36px; margin-right: 10px; border-radius: 8px;">
+                AI Фитнес Тренер
+            </a>
+            <div class="navbar-nav ms-auto">
+                <span class="nav-link" style="color: var(--text) !important; font-weight: 600;">{{ user.username
+                    }}</span>
+                <a class="nav-link" href="/profile">Профиль</a>
+                <a class="nav-link" href="/logout">Шығу</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Тост контейнері -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- AI Жоспар құру лоадері -->
+    <div class="plan-loading-overlay" id="planLoadingOverlay">
+        <div class="loader-spinner"></div>
+        <h3 style="font-weight: 700;">AI Жоспар құруда...</h3>
+        <p style="color: var(--text-muted); text-align: center; max-width: 300px; margin-top: 10px;">Бұл 10-20 секунд алуы мүмкін. Нейрожелі сіздің деректеріңізді талдап, жеке жоспар дайындауда. 🤖✨</p>
+    </div>
+
+    <div class="container my-4">
+        <h1 style="font-weight: 800; font-size: 2rem; margin-bottom: 28px;">
+            Қош келдіңіз, {{ user.username }}! 👋
+        </h1>
+
+        <!-- Мотивация баннер -->
+        {% if active_plan %}
+        <div class="motivation-banner">
+            <h5>🌟 Бүгінгі мотивация</h5>
+            <div class="motivation-text" id="motivationText">
+                {% if day_motivation %}
+                {{ day_motivation }}
+                {% else %}
+                Мотивация жүктелуде...
+                {% endif %}
+            </div>
+        </div>
+        {% endif %}
+
+        <div class="row g-3 mb-4">
+            <div class="col-md-3 col-6">
+                <div class="stat-card">
+                    <div class="stat-icon">⚖️</div>
+                    <div class="stat-label">Салмақ</div>
+                    <div class="stat-value">{{ user.weight or '—' }}</div>
+                    <div class="stat-sub">кг</div>
+                </div>
+            </div>
+            <div class="col-md-3 col-6">
+                <div class="stat-card">
+                    <div class="stat-icon">🎯</div>
+                    <div class="stat-label">Мақсат</div>
+                    <div class="stat-value" style="font-size: 1.1rem; line-height: 1.2; margin-top:10px;">{{ user.goal
+                        or '—' }}</div>
+                </div>
+            </div>
+            <div class="col-md-3 col-6">
+                <div class="stat-card">
+                    <div class="stat-icon">🏋️</div>
+                    <div class="stat-label">Деңгей</div>
+                    <div class="stat-value" style="font-size: 1.1rem; line-height: 1.2; margin-top:10px;">{{
+                        user.fitness_level or '—' }}</div>
+                </div>
+            </div>
+            <div class="col-md-3 col-6">
+                <div class="stat-card">
+                    <div class="stat-icon">💧</div>
+                    <div class="stat-label">Су (Бүгін)</div>
+                    <div class="stat-value" id="waterStatDisplay">0/8</div>
+                    <div class="stat-sub">стакан</div>
+                </div>
+            </div>
+        </div>
+
+        {% if not active_plan %}
+        <div class="sidebar-card text-center" style="padding: 40px;">
+            <h3>📋 Сізде жаттығу жоспары жоқ</h3>
+            <p>AI көмегімен жеке жоспар құрыңыз!</p>
+            <form action="/create_plan" method="post" style="max-width: 300px; margin: 0 auto;">
+                <select name="duration" class="form-select mb-3">
+                    <option value="7">7 күн</option>
+                    <option value="30">30 күн</option>
+                    <option value="60">60 күн</option>
+                    <option value="120" selected>120 күн</option>
+                </select>
+                <button type="submit" class="btn-primary-custom">🚀 Жоспар құру</button>
+            </form>
+        </div>
+        {% else %}
+
+        <div class="row g-4">
+            <!-- ДАШБОРД СОЛ ЖАҚ (Тапсырмалар + График) -->
+            <div class="col-lg-8">
+                <!-- Прогресс бар -->
+                <div class="progress-section">
+                    <div class="progress-stats">
+                        <div>
+                            <h4>📈 Бүгінгі прогресс</h4>
+                            <span id="progressCount" style="color: var(--text-muted); font-weight: 500;">{{
+                                completed_count }}/{{ total_count }} тапсырма</span>
+                        </div>
+                        <div class="percentage" id="progressPercentage">
+                            {{ ((completed_count / total_count * 100)|int if total_count > 0 else 0) }}%
+                        </div>
+                    </div>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar-fill" id="progressBar"
+                            style="width: {{ ((completed_count / total_count * 100)|int if total_count > 0 else 0) }}%;">
+                        </div>
+                    </div>
+                    <div class="progress-complete {% if completed_count == total_count and total_count > 0 %}active{% endif %}"
+                        id="progressComplete">
+                        <div style="font-size: 3rem;">🏆</div>
+                        <h5>Бәрі орындалды! Тамаша!</h5>
+                    </div>
+                </div>
+
+                <!-- Тапсырмалар -->
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+                    <h3 style="font-weight: 700;">📅 Бүгінгі тапсырмалар (Күн {{ current_day }})</h3>
+                </div>
+
+                {% if today_tasks %}
+                {% for task in today_tasks %}
+                <div class="task-item {% if task.is_completed %}completed{% endif %}" id="task-{{ task.id }}">
+                    <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 16px;">
+                        <div>
+                            <h5 style="font-weight: 700; margin-bottom: 6px;">{% if task.task_type == 'rest' %}🧘{% else
+                                %}🏋️{% endif %} {{ task.title }}</h5>
+                            <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 8px;">{{
+                                task.description }}</p>
+                            <div class="task-meta">
+                                {% if task.muscle_group and task.task_type != 'rest' %}<span class="badge-custom">💪 {{
+                                    task.muscle_group }}</span>{% endif %}
+                                {% if task.sets and task.reps and task.task_type != 'rest' %}<span class="badge-custom"
+                                    style="background: rgba(56, 178, 172, 0.15); color: #81e6d9; border-color: rgba(56, 178, 172, 0.3);">📐
+                                    {{ task.sets }} x {{ task.reps }}</span>{% endif %}
+                            </div>
+                        </div>
+                        <div>
+                            {% if not task.is_completed and task.task_type != 'rest' %}
+                            <button onclick="completeTask({{ task.id }})" class="btn-complete" id="btn-{{ task.id }}">✓
+                                Орындалды</button>
+                            {% elif task.is_completed %}
+                            <span class="badge-completed">✓ Орындалды</span>
+                            {% endif %}
+                        </div>
+                    </div>
+                </div>
+                {% endfor %}
+                {% else %}
+                <div class="sidebar-card text-center text-muted">🧘 Бүгінге тапсырма жоқ. Демалыс күні!</div>
+                {% endif %}
+
+                <!-- ГРАФИКТЕР СЕКЦИЯСЫ -->
+                <div class="chart-card mt-4">
+                    <h4 style="font-weight: 700; margin-bottom: 20px;">📊 14 Күндік Статистика</h4>
+                    <canvas id="progressChart" height="120"></canvas>
+                </div>
+            </div>
+
+            <!-- SIDEBAR ОҢ ЖАҚ -->
+            <div class="col-lg-4">
+
+                <!-- Су Трекері -->
+                <div class="sidebar-card">
+                    <h4>💧 Су трекері (Бүгін)</h4>
+                    <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 15px;">Мақсат: 8 стакан. Су
+                        ішуді ұмытпаңыз!</p>
+
+                    <div class="water-glasses" id="waterGlassesContainer">
+                        <!-- JS толтырады -->
+                    </div>
+
+                    <div class="water-container">
+                        <button class="btn-water" onclick="updateWater(-1)">−</button>
+                        <span id="waterCountText"
+                            style="font-weight: 700; font-size: 1.2rem; min-width: 40px; text-align: center;">0/8</span>
+                        <button class="btn-water" onclick="updateWater(1)">+</button>
+                    </div>
+                </div>
+
+                <div class="sidebar-card">
+                    <h4>📝 Прогрессіңіз</h4>
+                    <form action="/update_progress" method="post">
+                        <input type="number" step="0.1" name="weight" class="form-control mb-3"
+                            placeholder="Салмақ (кг)" value="{{ user.weight }}">
+                        <select name="mood" class="form-select mb-3">
+                            <option value="5">😊 Өте жақсы</option>
+                            <option value="4">🙂 Жақсы</option>
+                            <option value="3" selected>😐 Орташа</option>
+                        </select>
+                        <textarea name="notes" class="form-control mb-3" rows="2"
+                            placeholder="Ескертпелер..."></textarea>
+                        <button type="submit" class="btn-primary-custom">💾 Сақтау</button>
+                    </form>
+                </div>
+
+                <div class="sidebar-card">
+                    <h4>🔄 Жаңа жоспар</h4>
+                    <form action="/create_plan" method="post" class="d-flex gap-2">
+                        <select name="duration" class="form-select">
+                            <option value="30">30 күн</option>
+                            <option value="60">60 күн</option>
+                            <option value="120" selected>120 күн</option>
+                        </select>
+                        <button type="submit" class="btn-primary-custom" style="width: auto;">Құру</button>
+                    </form>
+                </div>
+
+                <div class="sidebar-card">
+                    <h4>🔔 Хабарлама Тесті</h4>
+                    <button onclick="fetchNotification()" class="btn-primary-custom" style="background: linear-gradient(135deg, #f6ad55, #ed8936);">Тест жасау</button>
+                </div>
+            </div>
+        </div>
+        {% endif %}
+    </div>
+
+    <!-- AI ЧАТ ҮШІН FLOAT WIDGET -->
+    <div class="chat-widget">
+        <button class="chat-button" onclick="toggleChat()">💬</button>
+        <div class="chat-window" id="chatWindow">
+            <div class="chat-header">
+                <h5>🤖 AI Тренер</h5>
+                <span class="close-chat" onclick="toggleChat()">✖</span>
+            </div>
+            <div class="chat-body" id="chatBody">
+                <div class="chat-msg bot">Сәлем, {{ user.username }}! Фитнес немесе тамақтану бойынша қандай сұрағыңыз
+                    бар? Мен жауап беруге дайынмын! 💪</div>
+            </div>
+            <div class="chat-input-area">
+                <input type="text" class="chat-input" id="chatInput" placeholder="Сұрақ қою..."
+                    onkeypress="handleChatEnter(event)">
+                <button class="btn-send" onclick="sendChatMessage()">➤</button>
+            </div>
+        </div>
+    </div>
+
+
+    <script>
+        // === ТАПСЫРМА ОРЫНДАУ ===
+        function completeTask(taskId) {
+            const btn = document.getElementById('btn-' + taskId);
+            const taskItem = document.getElementById('task-' + taskId);
+            if (btn) btn.disabled = true;
+
+            fetch('/complete_task/' + taskId, { method: 'POST' })
+                .then(response => response.json())
+                .then(data => {
+                    if (data.success) {
+                        taskItem.classList.add('completing');
+                        setTimeout(() => { taskItem.classList.add('completed'); taskItem.classList.remove('completing'); }, 600);
+                        if (btn) {
+                            const badge = document.createElement('span');
+                            badge.className = 'badge-completed'; badge.innerHTML = '✓ Орындалды';
+                            btn.replaceWith(badge);
+                        }
+                        document.getElementById('progressCount').textContent = data.completed + '/' + data.total + ' тапсырма';
+                        document.getElementById('progressPercentage').textContent = data.percentage + '%';
+                        document.getElementById('progressBar').style.width = data.percentage + '%';
+                        if (data.percentage >= 100) document.getElementById('progressComplete').classList.add('active');
+
+                        // Жаңарғанда графикті де қайта тартамыз
+                        loadChartData();
+                    }
+                });
+        }
+
+        // === СУ ТРЕКЕРІ ===
+        let totalWater = 0;
+        let waterGoal = 8;
+
+        function loadWater() {
+            fetch('/api/water/today')
+                .then(r => r.json())
+                .then(data => {
+                    totalWater = data.glasses || 0;
+                    waterGoal = data.goal || 8;
+                    renderWaterGlasses();
+                });
+        }
+
+        function updateWater(change) {
+            const endpoint = change > 0 ? '/api/water/add' : '/api/water/remove';
+            fetch(endpoint, { method: 'POST' })
+                .then(r => r.json())
+                .then(data => {
+                    if (data.success) {
+                        totalWater = data.glasses;
+                        renderWaterGlasses();
+                    }
+                });
+        }
+
+        function renderWaterGlasses() {
+            const container = document.getElementById('waterGlassesContainer');
+            const text = document.getElementById('waterCountText');
+            const statTarget = document.getElementById('waterStatDisplay');
+
+            if (!container) return;
+
+            container.innerHTML = '';
+            text.textContent = `${totalWater}/${waterGoal}`;
+            if (statTarget) statTarget.textContent = `${totalWater}/${waterGoal}`;
+
+            for (let i = 0; i < waterGoal; i++) {
+                const span = document.createElement('span');
+                span.className = 'glass ' + (i < totalWater ? 'filled' : '');
+                span.textContent = '💧';
+                container.appendChild(span);
+            }
+        }
+
+        // === AI ЧАТ ===
+        function toggleChat() {
+            document.getElementById('chatWindow').classList.toggle('open');
+        }
+
+        function handleChatEnter(e) {
+            if (e.key === 'Enter') sendChatMessage();
+        }
+
+        function sendChatMessage() {
+            const input = document.getElementById('chatInput');
+            const msg = input.value.trim();
+            if (!msg) return;
+
+            addChatBubble(msg, 'user');
+            input.value = '';
+
+            // Typing indicator
+            const typingId = addChatBubble('...', 'bot');
+
+            fetch('/api/chat', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ message: msg })
+            })
+                .then(r => r.json())
+                .then(data => {
+                    document.getElementById(typingId).remove();
+                    addChatBubble(data.response || "Қате орын алды", 'bot');
+                })
+                .catch(() => {
+                    document.getElementById(typingId).remove();
+                    addChatBubble("Байланыс қатесі", 'bot');
+                });
+        }
+
+        function addChatBubble(text, sender) {
+            const body = document.getElementById('chatBody');
+            const div = document.createElement('div');
+            const id = 'msg-' + Date.now();
+            div.id = id;
+            div.className = `chat-msg ${sender}`;
+            div.textContent = text;
+            body.appendChild(div);
+            body.scrollTop = body.scrollHeight;
+            return id;
+        }
+
+        // === TOAST УВЕДОМЛЕНИЯЛАР ===
+        function showToast(message, type) {
+            const container = document.getElementById('toastContainer');
+            const toast = document.createElement('div');
+            toast.className = 'toast-custom';
+
+            let icon = '💡';
+            if (type === 'water') icon = '💧';
+            if (type === 'motivation') icon = '🔥';
+
+            toast.innerHTML = `
+            <div class="toast-icon">${icon}</div>
+            <div class="toast-content"><p>${message}</p></div>
+        `;
+
+            container.appendChild(toast);
+
+            // Анимация кіруі
+            setTimeout(() => toast.classList.add('show'), 100);
+
+            // 8 секундтан соң кетуі
+            setTimeout(() => {
+                toast.classList.remove('show');
+                setTimeout(() => toast.remove(), 500);
+            }, 8000);
+        }
+
+        function showNativeNotification(message, type) {
+            if ("Notification" in window && Notification.permission === "granted") {
+                let title = "Жаңа хабарлама";
+                if (type === 'water') title = "💦 Су ішу уақыты!";
+                if (type === 'motivation') title = "🔥 Мотивация";
+
+                new Notification(title, {
+                    body: message,
+                    icon: "/static/logo.png",
+                    badge: "/static/logo.png",
+                    vibrate: [200, 100, 200]
+                });
+            }
+        }
+
+        function fetchNotification() {
+            fetch('/api/notifications')
+                .then(r => r.json())
+                .then(data => {
+                    if (data && data.message) {
+                        showToast(data.message, data.type);
+                        showNativeNotification(data.message, data.type);
+                    }
+                });
+        }
+
+        // === ГРАФИКТЕР (Chart.js) ===
+        let progressChart = null;
+
+        function loadChartData() {
+            const canvas = document.getElementById('progressChart');
+            if (!canvas) return;
+
+            fetch('/api/progress/history')
+                .then(r => r.json())
+                .then(data => {
+                    const ctx = canvas.getContext('2d');
+
+                    if (progressChart) progressChart.destroy();
+
+                    // Chart.js defaults for dark theme
+                    Chart.defaults.color = '#a0aec0';
+                    Chart.defaults.borderColor = 'rgba(255,255,255,0.05)';
+
+                    progressChart = new Chart(ctx, {
+                        type: 'line',
+                        data: {
+                            labels: data.dates,
+                            datasets: [
+                                {
+                                    label: 'Орындалған тапсырмалар',
+                                    data: data.tasks_completed,
+                                    type: 'bar',
+                                    backgroundColor: 'rgba(56, 178, 172, 0.4)',
+                                    borderRadius: 4,
+                                    order: 2
+                                },
+                                {
+                                    label: 'Салмақ (кг)',
+                                    data: data.weights,
+                                    type: 'line',
+                                    borderColor: '#667eea',
+                                    borderWidth: 3,
+                                    pointBackgroundColor: '#764ba2',
+                                    pointRadius: 4,
+                                    fill: false,
+                                    tension: 0.3,
+                                    yAxisID: 'y1',
+                                    order: 1
+                                }
+                            ]
+                        },
+                        options: {
+                            responsive: true,
+                            interaction: { mode: 'index', intersect: false },
+                            scales: {
+                                y: { type: 'linear', display: true, position: 'left', title: { display: true, text: 'Тапсырмалар' }, suggestedMin: 0, suggestedMax: 10 },
+                                y1: { type: 'linear', display: true, position: 'right', title: { display: true, text: 'Салмақ (кг)' }, grid: { drawOnChartArea: false } }
+                            },
+                            plugins: {
+                                legend: { position: 'top' }
+                            }
+                        }
+                    });
+                });
+        }
+
+        // INIT
+        document.addEventListener('DOMContentLoaded', () => {
+            loadWater();
+            loadChartData();
+
+            // Жүйелік хабарламаларға (Push Notification) рұқсат сұрау
+            if ("Notification" in window) {
+                if (Notification.permission !== "granted" && Notification.permission !== "denied") {
+                    Notification.requestPermission();
+                }
+            }
+
+            // Тосттар мен хабарламалар әр 1 минут сайын шығады (тест үшін)
+            setInterval(fetchNotification, 60 * 1000);
+            // Бастапқы кірген кезде де 5 секундтан соң бір рет шығады
+            // setTimeout(fetchNotification, 5000);
+
+            // АСИНХРОНДЫ ЖОСПАР ҚҰРУ (POLLING)
+            document.querySelectorAll('form[action="/create_plan"]').forEach(form => {
+                form.addEventListener('submit', function (e) {
+                    e.preventDefault();
+                    
+                    const duration = this.querySelector('select[name="duration"]').value;
+                    const formData = new FormData();
+                    formData.append('duration', duration);
+                    
+                    document.getElementById('planLoadingOverlay').classList.add('active');
+                    
+                    fetch('/create_plan', {
+                        method: 'POST',
+                        body: formData,
+                        headers: {
+                            'X-Requested-With': 'XMLHttpRequest'
+                        }
+                    })
+                    .then(r => r.json())
+                    .then(data => {
+                        if (data.status === 'processing') {
+                            pollPlanStatus();
+                        }
+                    });
+                });
+            });
+        });
+
+        function pollPlanStatus() {
+            const inter = setInterval(() => {
+                fetch('/api/plan_status')
+                .then(r => r.json())
+                .then(data => {
+                    if (data.status === 'completed' || data.status === 'error') {
+                        clearInterval(inter);
+                        window.location.reload();
+                    }
+                })
+                .catch(err => console.log(err));
+            }, 2000);
+        }
+
+    </script>
+</body>
+
+</html>
